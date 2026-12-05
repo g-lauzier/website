@@ -1,7 +1,7 @@
 ---
 layout: gl-default
 title: "Writing"
-description: "Field notes on fintech, AI, cybersecurity, and creative tech, and the rails, protocols, and engines behind them."
+description: "Field notes on investment judgment, fund leadership, fintech, AI, cybersecurity, and creative tech."
 writing_assets: true
 ---
 
@@ -9,7 +9,7 @@ writing_assets: true
   <div class="gl-section gl-writing-section">
     <p class="gl-section-label">Writing</p>
     <h1 class="gl-section-title">Field Notes.</h1>
-    <p class="gl-section-body">Essays and project notes on fintech, AI, cybersecurity, and creative tech. <a href="{{ '/sector-primitives/' | relative_url }}">Read my investment thesis across twelve sectors.</a></p>
+    <p class="gl-section-body">Essays on investment judgment, fund leadership, fintech, AI, cybersecurity, and creative tech. <a href="{{ '/sector-primitives/' | relative_url }}">Read my investment thesis across twelve sectors</a> or explore <a href="{{ '/tag/partner-notes/' | relative_url }}">my notes on leading an investment partnership</a>.</p>
 
     <section class="gl-writing-archive" aria-labelledby="writing-list-title">
       <div class="gl-writing-list-toolbar">
@@ -34,7 +34,7 @@ writing_assets: true
         <li data-writing-entry data-topics="{{ post.categories | jsonify | escape }}">
           <a href="{{ post.url | relative_url }}" class="gl-post-row" aria-labelledby="writing-title-{{ forloop.index }}">
             <time class="gl-post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
-            <span class="gl-post-title" id="writing-title-{{ forloop.index }}">{{ post.title | escape_once }}</span>
+            <span class="gl-post-title" id="writing-title-{{ forloop.index }}">{{ post.title | escape_once }}{% if post.retrospective_added_at %} <small class="gl-post-retrospective">Retrospective</small>{% endif %}</span>
             <span class="gl-post-tag">{% if post.categories.first == 'ai' %}AI{% else %}{{ post.categories.first | replace: '-', ' ' | escape }}{% endif %}</span>
           </a>
         </li>

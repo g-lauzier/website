@@ -6,7 +6,10 @@ layout: gl-default
   <!-- ── TAG HERO ── -->
   <div class="gl-section gl-tag-hero">
     <p class="gl-section-label">Tag</p>
-    <h1 class="gl-tag-heading">{{ page.title | upcase }}</h1>
+    <h1 class="gl-tag-heading">{{ page.title | replace: '-', ' ' | upcase }}</h1>
+    {% if page.title == 'partner-notes' %}
+    <p class="gl-section-body">Managing Partner and General Partner perspectives on investment decisions, portfolio construction, founder support, and the responsibilities of leading a firm. These essays were added retrospectively; each shows its archive date and addition date.</p>
+    {% endif %}
     <p class="gl-tag-count">
       {% assign post_count = page.posts | size %}
       {{ post_count }} {% if post_count == 1 %}entry{% else %}entries{% endif %} in the field notes.
@@ -20,7 +23,7 @@ layout: gl-default
       {% for post in sorted_posts %}
       <a href="{{ post.url }}" class="gl-post-row">
         <span class="gl-post-date">{{ post.date | date: "%b %d, %Y" }}</span>
-        <span class="gl-post-title">{{ post.title }}</span>
+        <span class="gl-post-title">{{ post.title | escape_once }}{% if post.retrospective_added_at %} <small class="gl-post-retrospective">Retrospective</small>{% endif %}</span>
         <span class="gl-post-tag">{% if post.categories.first %}{{ post.categories.first }}{% elsif post.tags.first %}{{ post.tags.first }}{% endif %}</span>
       </a>
       {% endfor %}

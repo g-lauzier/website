@@ -46,6 +46,7 @@ body:has(.gl-article-main) { overflow-x: clip; }
 .gl-article-deck { max-width: 58ch; margin: 1.4rem 0 0; color: var(--article-copy, var(--text)); font-size: 1.18rem; line-height: 1.65; text-wrap: pretty; }
 .gl-article-byline { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.6rem; color: var(--muted); font-size: 0.75rem; line-height: 1.6; }
 .gl-article-author { color: var(--text); }
+.gl-article-retrospective { max-width: 58ch; margin: 1rem 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.65; }
 .gl-article-hero { min-width: 0; max-width: 720px; margin: 2.5rem auto 0; }
 .gl-article-hero > img,
 .gl-article-slide > img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
