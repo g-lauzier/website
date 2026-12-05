@@ -13,11 +13,12 @@ image_width: 1600
 image_height: 900
 image_alt: "A cutaway metal lock shows its brass pins above a matching key."
 image_caption: "AI-generated editorial illustration."
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 At 10:00 a producer removes a freelance editor from a film project. The editor still has a studio account, belongs to another production, and submitted a render at 09:58. Three teams now have to answer a surprisingly precise question. Can the editor view the film, can the render finish, and who can collect the finished file?
 
-A permissions screen makes the producer’s action visible. The underlying cybersecurity protocol has to give the review application, render worker, and delivery service a consistent meaning for that action. This is the kind of infrastructure I am looking for when I talk about investing in protocols. Its value shows up in what happens to an ordinary piece of work after someone’s authority changes. [Sector primitives](/sector-primitives/)
+The permission change needs a precise meaning across the review application, render worker, and delivery service. Each must know which actions remain allowed, when the new decision takes effect, and how to behave when permission data is unavailable. That shared agreement is what interests me as an investor in [sector primitives](/sector-primitives/): several products can rely on it while handling different parts of the work.
 
 ## Give each service a question it can answer
 

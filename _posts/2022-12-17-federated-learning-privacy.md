@@ -9,10 +9,10 @@ description: "How federated learning keeps training data distributed, why model 
 permalink: "/federated-learning-privacy/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Federated learning changes where model training happens. Instead of collecting every participant’s records in one place, it coordinates learning across devices or organizations that retain their own data. That can reduce the need to move sensitive records, but it does not automatically make the resulting system private, secure, or fair.
+Federated learning coordinates model training while participating devices or organizations keep their records locally. The records stay distributed; information derived from them still moves through the training process. Understanding those messages is the starting point for evaluating both the model’s usefulness and the privacy claim.
 
 The useful question is therefore more precise than “Can we train without sharing data?” Ask **which information moves, who can observe it, and what an observer could infer**. A gradient, activation, or trained model can reveal information even when the original record never leaves its owner.
 

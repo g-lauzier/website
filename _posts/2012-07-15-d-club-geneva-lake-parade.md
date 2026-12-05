@@ -16,10 +16,10 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Noctune on Vimeo"
 image_source: "https://vimeo.com/46101379"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/geneva-lake-parade-2012.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-D! Club brought its DJs to Geneva’s 2012 Lake Parade on a float. A collaborator shot the footage and I edited it for Noctune. The sequence has two subjects moving together, the performers on board and the crowd along the parade.
+My role in this Noctune film was editing footage shot by a collaborator at Geneva’s 2012 Lake Parade. D! Club’s DJs performed aboard a float, with the crowd following the parade around them. That moving setting gives the sequence two connected points of attention: the performance on board and its place within the larger event.
 
 The lineup featured M.A.N.D.Y., Coxswain, Salvatore Freda, Djerry C, Bad Nelson, Radi, The Phat Crew, Moussy Key, Koma and Keith Hurtigan. The footage places their performances within the moving setting of the float and the wider event.
 

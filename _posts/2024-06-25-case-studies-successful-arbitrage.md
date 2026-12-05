@@ -9,12 +9,12 @@ description: "Three hypothetical DEX arbitrage examples show how pool prices, fe
 permalink: "/case-studies-successful-arbitrage/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A price difference between two decentralized exchanges is an invitation to calculate, not evidence of a profit. The relevant prices are the amounts obtainable for the intended trade size, after fees and price impact, at the state in which the transaction executes.
 
-The three cases below are **hypothetical worked examples**. They illustrate token launches, stablecoin imbalances, and liquidity moving between pools. They are not verified trades, interviews, or reported investment returns.
+The three **hypothetical worked examples** below follow token launches, stablecoin imbalances and liquidity moving between pools. Read each in the same order: define the assets and route, quote the trade at size, then reconcile the ending balance with every cost. The figures illustrate that method and represent no reported or verified investment returns.
 
 ## Introduction
 

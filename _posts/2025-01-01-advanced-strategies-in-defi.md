@@ -9,7 +9,7 @@ description: "Spreads, straddles, strangles, condors, and butterflies explained 
 permalink: "/advanced-strategies-in-defi/"
 image_width: 1456
 image_height: 816
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 An options strategy expresses a view about price, time, and volatility. Combining several options lets a trader shape that exposure more precisely, but also makes execution and settlement more demanding. Putting the contracts on a blockchain changes the infrastructure; it does not change the need to understand the payoff.
@@ -76,7 +76,7 @@ Protocol names and interfaces change. Evaluate a venue using its current deploym
 
 ## Risks and Practical Considerations
 
-The most important practical distinction is between a bounded payoff and a reliably bounded position. The payoff assumes all legs remain valid and settle on matching terms. Different oracle sources, expirations, multipliers, or collateral rules can invalidate that assumption.
+A bounded expiry payoff assumes that every leg exists in the intended quantity and settles on matching terms. Check that assumption at entry, during the holding period and at settlement. If the long hedge is unavailable while the short leg has already filled, the live position differs from the payoff diagram. Differences in price sources, expirations, multipliers or collateral rules can also break the intended relationship.
 
 Check liquidity for both entry and exit. Include bid-ask spreads, transaction fees, and any protocol charges. Review liquidation rules for short legs: a position with a favorable final payoff can still face an adverse path before expiration.
 

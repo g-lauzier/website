@@ -2,7 +2,7 @@
 layout: posts/post
 title: "When Big-O isn't the bottleneck: allocation"
 date: 2026-05-01 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["performance", "profiling", "gc"]
 description: "Two linear-time implementations can put very different pressure on memory. Profile allocations, garbage collection, and latency before changing a hot path."
@@ -31,7 +31,7 @@ Allocation-heavy code may increase garbage-collection work and contribute to lat
 
 A stable p50 and an erratic p99 are clues, not a diagnosis. Slow downstream calls, lock contention, CPU throttling, cache misses, and queue buildup can create a similar pattern. Algorithmic growth and allocation pressure can also occur together.
 
-Compare latency with CPU, event-loop delay or queue depth, allocation profiles, and GC events over the same workload. The useful question is whether those observations support a causal explanation that a controlled change can test.
+Compare latency with CPU, event-loop delay or queue depth, allocation profiles, and GC events over the same workload. Keep the arrival rate and mix of small and large requests fixed during the comparison. Otherwise, a run with fewer expensive requests can make an unchanged implementation appear faster. The useful result is a causal explanation that a controlled change can test, with rejected requests and retained memory included alongside successful response times.
 
 ## Where the allocations hide
 

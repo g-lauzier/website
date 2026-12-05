@@ -9,10 +9,10 @@ description: "Logic Theorist, General Problem Solver, and ELIZA: three early app
 permalink: "/1st-ai-projects/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Early artificial intelligence explored a question that still matters: which parts of human reasoning can be expressed as procedures a computer can follow? Three influential projects approached it differently. Logic Theorist searched for proofs, General Problem Solver organized problem solving, and ELIZA generated conversational responses.
+A program that finds a logical proof, one that plans a sequence of moves, and one that holds a conversation can all look intelligent. Their mechanisms can be very different. Logic Theorist, General Problem Solver, and ELIZA make those differences visible: each turned a particular account of reasoning or conversation into procedures a computer could execute.
 
 These systems did not learn from vast datasets in the way many contemporary models do. Their capabilities depended on representations, rules, and search strategies designed by people. Looking at those mechanisms is more informative than describing them simply as machines that could “think.”
 

@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/generatedart_fractal_art_7eeffb8b-eb2b-4e45-b8c2-9ac36d7d9c35-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Generative art starts with a choice about behavior. Do you want branching growth, smooth variation, coordinated motion, a learned image distribution or a set of tiles that fit together? Different algorithms answer different questions.
 
-The techniques below are a vocabulary for building those behaviors. Some generate structure, some search for a solution and some render an existing scene. They can be combined, but understanding their roles makes experimentation more deliberate.
+These techniques occupy different places in a project. An L-system can define a branching structure; a search method can select among candidates; ray marching can render the chosen form. Decide first whether the problem concerns the rules, the choice of result or its presentation. That helps you change the relevant part of the system when an experiment disappoints.
 
 ## Fractals
 

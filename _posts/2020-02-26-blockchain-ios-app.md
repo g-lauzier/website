@@ -14,10 +14,10 @@ image_height: 900
 image_alt: "A chain of blue cubes passes through a smoked-glass rectangle, suggesting blockchain transactions on a mobile device."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/blockchainiosapp.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-I built BlockchainiOSApp as a small educational prototype: a way to make the structure of a transaction and a chain of blocks visible on an iPhone. The focus was learning through interaction, rather than moving real money.
+I built BlockchainiOSApp so a learner could follow a transfer from an iPhone form to its serialized record and place in a local chain. The useful moment is seeing how a change to the amount, recipient or fee changes the record underneath the interface. This was an educational prototype; its balances and transactions represent a demonstration.
 
 ## From a form to a block
 

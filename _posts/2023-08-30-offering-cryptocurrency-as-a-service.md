@@ -14,10 +14,10 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/08/generatedart_crypto_as_a_service_81d358a8-5545-4b22-845b-767a0d7aed80-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-For a smaller bank, cryptocurrency services can be a way to serve a specific client need. They are also an operating commitment: custody, execution, customer support, compliance, and incident response must work together. The decision should begin with a defined service and a credible business case.
+For a smaller bank, the first crypto-service decision is which client problem it will own from instruction to resolution. A custody customer needs to retrieve assets, an execution customer needs an explained trade, and both need a contact when the expected result fails to arrive. That service promise determines the operating capabilities and costs the business case must fund.
 
 “Crypto as a service” can mean very different things. Referring a client to an external provider is different from executing trades, holding private keys, or offering staking. Each model allocates responsibility differently, so the first step is to decide what the bank intends to provide.
 

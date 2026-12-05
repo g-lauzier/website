@@ -9,12 +9,12 @@ description: "A practical review of contract risks, from reentrancy and permissi
 permalink: "/smart-contract-security-best-practices/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Smart-contract security begins with the rules a system is supposed to enforce. Which assets can move, who can authorize a change, and which external information must be trusted? An implementation can behave exactly as written and still expose funds if those rules are incomplete.
 
-The most useful security work connects design, code, deployment, and operations. An audit is one part of that process; it is not a substitute for clear invariants or a plan for responding when an assumption fails.
+Write the rules in a form the team can test. For a hypothetical escrow, releasing funds should require the designated authority, respect the agreed conditions, and prevent a second release of the same deposit. Carry those properties through code review, deployment configuration, monitoring, and incident response. Each stage provides a different opportunity to find where the implementation and the intended agreement diverge.
 
 ## Introduction and Context
 

@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Exploring the Future of Finance with GenerativeFinance (GEFI.io)"
 date: 2023-01-28 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["ai-algorithms-in-banking", "ai-driven-investment"]
 post_image: "/assets/images/writing/future-of-finance-with-generativefinance.webp"
@@ -29,7 +29,7 @@ A generative model learns patterns from data and produces new samples. A forecas
 
 ## The Potential of [Generative Finance](https://gefi.io)
 
-The attraction is the ability to investigate more possibilities: alternative market paths, changes in portfolio exposures, or conditions under which a strategy fails. The risk is mistaking a model's output for evidence about the world.
+The attraction is a research process another person can challenge. An experiment should name the financial question, preserve the inputs available at the time, and show which result would change the proposed decision. Alternative market paths and synthetic observations are useful when they help investigate that question; their realism alone does not validate the model.
 
 An experiment needs a comparison. Does the model improve on a simple baseline? Does the improvement survive transaction costs and data held out from training? Does it remain useful when the market behaves differently from the period used to build it? These are better questions than whether the output looks sophisticated.
 

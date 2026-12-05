@@ -14,10 +14,10 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_blockchain_design_2646b05c-8a51-400f-8a48-d65ace71f92f-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Building a small blockchain is a useful way to learn how records, cryptography, and distributed systems fit together. The first milestone is a program whose behavior you can explain and test. A production network adds a much harder problem: independent participants must agree on valid state while some participants may be faulty or hostile.
+Start a blockchain experiment with a record you can deliberately change. Can the program detect the edit? Can it reject a transaction signed for a different recipient? Can two implementations apply the same transfer and produce the same balances? These small tests make the roles of hashes, signatures and state rules visible before tackling agreement among independent, potentially hostile participants.
 
 The examples below separate those concerns. A local hash chain demonstrates tamper detection and a simplified work requirement. A bounded network receiver illustrates message framing. A transaction example shows which fields must be authenticated. They are learning components, not a deployable financial system.
 

@@ -16,10 +16,10 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Guillaume J. Lauzier on Vimeo"
 image_source: "https://vimeo.com/42269464"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/festival-robotique-epfl-2012.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-On 5 May 2012, I filmed the fifth EPFL Robotics Festival in Lausanne. The report follows the demonstrations, exhibitors, and public encounters that made robotics tangible beyond the laboratory. I filmed and edited the video using Final Cut Pro.
+On 5 May 2012, I filmed the fifth EPFL Robotics Festival in Lausanne and edited the report in Final Cut Pro. The film moves between robots in motion and the people explaining how they work. Together, those demonstrations and conversations give a public audience a way to connect an unfamiliar machine with an observable behavior.
 
 [EPFL’s report](https://actu.epfl.ch/news/robotic-festival-2012/) records approximately 15,000 visitors at that edition and features this video. The attraction was the opportunity to observe robots closely, ask questions, and, in some cases, interact with them.
 

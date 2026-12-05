@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_supply_chain_of_generative_assets.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A generative artwork can depend on several people's work: a data provider, an artist, a developer, and sometimes a model creator. Tokenizing the output creates a new record of the asset, but it does not explain those contributions automatically. A useful supply chain makes their relationships visible.
 
-The aim is to trace how an output was produced and what each participant is entitled to receive. That requires both technical records and agreements: where the input came from, which version of the algorithm ran, what rights permit its use, and how revenue should be allocated.
+Each handover needs two linked records: what was delivered and what the recipient is allowed or required to do with it. A dataset version should lead to its permission record; a rendered edition should lead to its generator inputs; a contributor payment should lead to the sale and agreement that determined it. Following those links makes both provenance and payment disputes easier to investigate.
 
 ## Supply chain of generative assets
 

@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Decentralized Data Storage: An Overview of Techniques and Algorithms"
 date: 2023-01-07 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["algorithms"]
 post_image: "/assets/images/decentralized-data-storage.webp"
@@ -16,7 +16,7 @@ A storage system becomes interesting when something goes wrong: a disk disappear
 
 After my [2022 introduction to decentralized storage](https://guillaumelauzier.com/decentralized-storage-management/), I wanted to examine the mechanisms behind those promises. This guide connects the main techniques to the problems they solve. They are building blocks, not a checklist that every system must implement.
 
-The first distinction is between *distribution* and *control*. A cloud service can distribute data across thousands of machines under one operator. A decentralized network distributes some control among participants. Both need a clear consistency model, a recovery plan, and an account of whom they trust.
+The first distinction is between *distribution* and *control*. A cloud service can distribute data across thousands of machines under one operator. A decentralized network distributes some control among participants. Both need a clear consistency model, a recovery plan, and an account of whom they trust. Read the sections against one concrete promise: after a client receives a successful write response, which failures may occur before that write becomes unrecoverable? The answer connects replication, agreement, recovery, and the meaning of an acknowledgement.
 
 ## Distributed systems {#Distributed-systems}
 

@@ -9,12 +9,12 @@ description: "When flexible mining demand might support renewable energy—and t
 permalink: "/crypto-mining-clean-energy-revolution/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Bitcoin mining can be a flexible buyer of electricity. In the right setting, that flexibility may help a renewable-energy project sell power that would otherwise be curtailed, or reduce demand when the grid is under pressure. Whether it produces an environmental benefit depends on the specific project and the alternative use of that electricity.
 
-That is the case worth examining. Cheap energy is not necessarily clean energy, and a profitable mine is not necessarily a beneficial grid resource. The assessment needs to connect the miner's operating behavior with generation, emissions, investment, and local impacts.
+The operating contract matters as much as the electricity source. If a mine is counted as a flexible load, establish who can curtail it, how quickly it must respond and what the meters show when a curtailment is requested. Those records connect the project's environmental claim to behavior an operator can verify.
 
 This article's original discussion drew on publications available around 2022. Historical claims are identified below, with later research separated from them. The question remains practical: under what conditions does mining improve an energy system's outcomes?
 

@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_homomorphic_encryption.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Encryption usually protects information while it is stored or transmitted. Processing it often means decrypting it first. Homomorphic encryption changes that arrangement: a service can perform supported computations on ciphertexts, returning a result that the key holder can decrypt.
 
-The appeal is concrete. A data owner may want a computation performed without giving the operator access to the underlying values. The challenge is designing a useful calculation, an acceptable performance budget, and a security model that covers the entire exchange.
+The first design decision is the question the service must answer. An encrypted total requires a different calculation from a search, a comparison, or a model prediction. Specify that result, who may decrypt it, and how quickly it is needed before choosing a scheme. Those requirements determine whether the additional computation buys a useful confidentiality guarantee.
 
 ## Computing without revealing the input
 

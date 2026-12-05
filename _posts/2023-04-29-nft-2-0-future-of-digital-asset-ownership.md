@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_generative_art_urban_art_bf96e126-333d-426b-a163-079f50a522ad.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 An NFT can do more than point to a static image. Its associated artwork can change, access rights can depend on its ownership, and applications can combine it with other assets. These possibilities are often grouped under the label **NFT 2.0**.
 
-That label is informal. It is not a single protocol, a technical standard, or a guarantee of compatibility. Its value is as a prompt to ask what additional behavior an asset needs—and what dependencies that behavior introduces.
+The label is informal and describes no single technical standard. Evaluate each promised behavior separately: what makes the artwork change, which application grants access, and what another application needs to interpret the asset. A collector should be able to distinguish behavior that follows documented rules from behavior that depends on the issuer continuing to run a service.
 
 ## Dynamic and interactive assets
 

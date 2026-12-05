@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How to spot AWS Savings Plan gaps before the bill arrives"
 date: 2026-04-08 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["cloud-cost", "aws", "finops"]
 description: "Review coverage and utilization together, inspect hourly commitments, and distinguish a real Savings Plan gap from usage that should stay On-Demand."
@@ -21,7 +21,7 @@ _Originally published on [Algosize](https://algosize.com/blog/how-to-spot-aws-sa
 
 A Savings Plan can be fully utilized while a substantial amount of eligible usage is still billed On-Demand. It can also be underutilized during quiet hours and exhausted during busy ones. A single monthly percentage will not explain both situations.
 
-The useful review combines utilization, coverage, and the workload behind them. The four checks below help identify where a commitment no longer fits. They also help avoid buying a larger commitment to cover usage that should instead be stopped, resized, or left flexible.
+The review should end with a purchasing or workload decision. Match utilization and coverage to the same hours, identify which work consumed the commitment, and ask what will still run after planned changes. The four checks below separate a commitment that no longer fits from temporary demand and avoidable usage. The worked example shows why improving a coverage percentage can leave the total bill unchanged.
 
 ## The metric you actually want
 

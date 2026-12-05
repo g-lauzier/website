@@ -9,7 +9,7 @@ description: "Where additive manufacturing can reduce stock and material waste, 
 permalink: "/reducing-waste-3d-printing/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 3D printing can change when a product is made as much as how it is made. Instead of ordering a large batch and storing the excess, a manufacturer may produce a smaller quantity when demand becomes clear. For the right part, that can reduce obsolete inventory, support repair and make customization practical.
@@ -30,7 +30,7 @@ The most promising starting points are parts whose demand is uncertain, whose ge
 
 ## Evaluate the whole supply chain {#reducing-waste-and-excess-inventory-in-the-supply-chain-from-raw-materials-to-end-of-life-disposal}
 
-A digital inventory stores designs, specifications and production instructions. It does not remove the need for physical feedstock, equipment, trained operators or inspection capacity. Those resources must be available when the order arrives.
+A digital inventory is useful only when a stored design can become an accepted part when needed. Keep the design version, material specification, production instructions and inspection requirements together. Then check whether feedstock, equipment, operators and inspection capacity will be available within the repair deadline. An archived file alone does not establish a working supply route.
 
 Map the full route before claiming a saving: feedstock production, transport, printing, supports, failed builds, cleaning, machining, finishing, use and disposal. Count recoverable material separately from material that is actually recovered and reused at the required quality.
 

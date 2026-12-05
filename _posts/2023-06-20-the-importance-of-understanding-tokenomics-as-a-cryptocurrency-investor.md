@@ -2,7 +2,7 @@
 layout: posts/post
 title: "The Importance of Understanding Tokenomics as a Cryptocurrency Investor"
 date: 2023-06-20 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["blockchain"]
 post_image: "/assets/images/writing/the-importance-of-understanding-tokenomics-as-a-cryptocurrency-investor.webp"
@@ -35,7 +35,7 @@ A simple hypothetical example illustrates the distinction. At a quoted price of 
 
 Ask who owns the supply and when they can transfer it. Separate founders, investors, employees, treasury reserves, and public distributions. Review vesting dates, cliffs, and any rights to accelerate or change them.
 
-A concentrated distribution creates questions about voting influence and potential selling pressure. An unlock is not proof that holders will sell, but it changes what they can do. Compare scheduled unlocks with realistic market depth rather than assuming the headline trading volume can absorb them.
+Put unlocks on the same dated schedule as treasury spending and expected service revenue. A holder becoming free to sell and a treasury needing to sell are different sources of potential supply. Neither establishes the eventual market order, but the distinction helps identify whose incentives to transact may coincide. Compare those possible flows with executable market depth at the relevant size.
 
 ### Utility: identify the actual source of demand
 

@@ -16,10 +16,10 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Noctune on Vimeo"
 image_source: "https://vimeo.com/44726108"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/chocolate-festival-2012.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-For Noctune, I filmed and edited Lausanne’s CHOCOLATE Festival in 2012. The report cuts between the performers, the crowd and the festival setting. Watch the audience shots alongside the stage footage to see what the edit tells you about the room as well as the performers.
+I filmed and edited this report from Lausanne’s CHOCOLATE Festival in 2012 for Noctune. The sequence moves among performers, audience and setting, giving the event a sense of place. Seen together, the stage and crowd shots show how the film’s subject extends beyond the people performing.
 
 A second [Noctune film with R3hab](/montreux-lausanne-r3hab/) from that summer follows one artist across two venues. The CHOCOLATE report takes a different unit of coverage, a festival in one city.
 

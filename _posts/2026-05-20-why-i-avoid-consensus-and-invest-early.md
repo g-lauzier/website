@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Why I avoid consensus and invest early"
 date: 2026-05-20 09:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["venture"]
 tags: ["venture-capital", "early-stage", "conviction"]
 description: "Early conviction needs a differentiated insight, a clear account of what could be wrong, and a process that helps founders move forward."
@@ -65,7 +65,7 @@ The useful workflow begins with a coherent record of the company: its thesis, cu
 
 A practical process also distinguishes facts from interpretations. “The customer signed a paid pilot” is different from “the product has strong demand.” Keeping both the observation and the inference visible makes discussion more productive and later review more honest.
 
-After a decision, preserve the reasoning. If the company succeeds or struggles, the team can revisit what it expected, which signals were informative, and which assumptions were weak. That creates institutional memory that can improve future judgment.
+After a decision, preserve the reasoning in a form that can be revisited. For the reconciliation example, record the expectation that a second marketplace can adopt the matching engine with limited custom work, then compare it with the integration that actually happens. A change in valuation or a prestigious new investor does not answer that technical and commercial question. Keeping the original hypothesis visible makes it harder to rewrite the investment rationale around later events.
 
 The platform needs to support this behavior. The value comes from how consistently the team uses the information, rather than the volume of notes it stores.
 

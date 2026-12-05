@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Bootstrapping and Equity Management"
 date: 2023-06-10 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["bootstrapping", "business-model", "cap-table"]
 post_image: "/assets/images/writing/bootstrapping-equity-management.webp"
@@ -61,7 +61,7 @@ Use this kind of model to ask what the company receives for each change in owner
 
 Some businesses need substantial capital before they can generate revenue. Others face a time-sensitive opportunity or a development cycle that customer payments cannot support. In those cases, insisting on bootstrapping can become a constraint rather than a discipline.
 
-Compare funding paths against the same operating plan. What can the company accomplish from revenue? What changes with additional capital? Which costs are reversible if demand disappoints? A funding decision is stronger when these questions have answers beyond “we could hire more people.”
+Compare funding paths against the same dated operating plan. Put customer collections, payroll and the next financing milestone on one cash schedule. Then delay the largest expected receipt and the next raise separately. The first month in which obligations exceed available cash tells the founders when they need to change spending or financing assumptions. A lower dilution figure cannot answer that timing question.
 
 ## Avoiding the Equity Trap through Equity Management
 

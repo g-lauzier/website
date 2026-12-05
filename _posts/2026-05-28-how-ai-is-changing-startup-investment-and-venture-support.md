@@ -14,12 +14,12 @@ image_alt: "Graphite architectural modules linked by blue optical threads beneat
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 _Originally published on [Axal VC](https://axal.vc/articles/how-ai-is-changing-startup-investment-and-venture-support)._
 
-AI can change venture work most immediately in the tasks surrounding a decision: finding relevant context, organizing evidence, preparing follow-ups, and tracking what happens next. Those tasks consume time and shape the quality of the conversation between a founder and an investor.
+A useful investment brief should let a partner find the source of a claim, see what remains uncertain, and arrive with better questions. A useful portfolio workflow should carry a founder’s request through to a clear next action. These are concrete places to evaluate AI in venture work, because the team can inspect both the evidence it receives and the work it completes.
 
 My thesis is that a better operating system for venture should make judgment easier to exercise. Faster document production is useful only if the team can tell which statements are supported, which questions remain open, and who is responsible for the next action. That is the direction behind Axal VC.
 

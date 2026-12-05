@@ -13,6 +13,7 @@ image_width: 1600
 image_height: 900
 image_alt: "A projection operator faces a white outline that spans two offset stage panels."
 image_caption: "AI-generated editorial illustration."
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Imagine a cue called *Fold*. At the first downbeat of a chorus, a blue paper bird opens its wings across the back wall. The unfolding takes two seconds. At the next venue, the band will play the same song, the wall will be split into three panels, and a different technician will run the show. What exactly should the artist hand over?
@@ -29,7 +30,7 @@ Open Sound Control (OSC) gives software a way to address a receiver and pass typ
 
 A controller sending *Fold* can work perfectly while the screen stays blank. The playback machine needs the bird model, textures, animation and any renderer-specific settings that affect its appearance. A binary glTF asset can carry geometry and images in one file, although it can also reference textures outside that file. A successful preview on the artist's laptop can conceal a dependency on a nearby folder. [Khronos glTF 2.0 specification, binary container](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#glb-file-format-specification)
 
-For the handover, include the approved asset version, a list of dependencies, a reference clip and one still of each end pose. Load the package on a clean machine with the network disconnected. Can the second technician reproduce the blue wings, the opening direction and the final hold? That question gives the artist a way to approve a different rendering implementation without requiring the two machines to produce identical pixels.
+For the handover, include the approved asset version, dependencies, reference clip and end-pose stills. Agree what acceptance means before testing: the blue wings, opening direction, two-second duration and final hold must survive; pixel-level differences between renderers may be acceptable. Load the package on a clean machine with the network disconnected, then have the second technician compare those properties. A failed check now identifies a dependency or behavior to resolve before the venue rehearsal.
 
 ## Rehearse the downbeat at the screen
 

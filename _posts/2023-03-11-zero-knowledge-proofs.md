@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_cryptography_encryption_a29f64d4-9071-412d-bdd5-4f6e75dd92c1-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A zero-knowledge proof lets someone establish that a statement is true while withholding the private information used to prove it. The useful separation is between a **public statement**, which the verifier is allowed to know, and a **private witness**, which remains hidden.
 
-For example, a carefully designed credential system could prove that a signed birth date satisfies an age threshold without publishing the date itself. The proof must also establish that the credential comes from an accepted issuer. Hiding a date is not useful if someone can invent the underlying credential.
+Consider an age check. A useful proof would establish that a credential bears an accepted issuer’s signature and that its private birth date meets the threshold on a stated reference date. Those conditions belong in the claim being verified. Merely hiding the date leaves unanswered whether the credential is authentic or the eligibility calculation is correct.
 
 ## Understanding Zero-Knowledge Proofs
 

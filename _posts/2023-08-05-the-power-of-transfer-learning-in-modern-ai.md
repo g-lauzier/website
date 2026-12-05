@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/transfer-learning.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Transfer learning starts from something a model has already learned and adapts it to a new task. Instead of learning every visual or linguistic feature from scratch, a team can reuse a representation and spend its effort on the part of the problem that is specific to its data.
 
-The benefit is conditional. A pretrained model may reduce the amount of training needed, but it can also bring unsuitable features, biases, or licensing constraints. The goal is to test whether the starting point helps the intended task.
+Treat the pretrained model as a package of weights, preprocessing rules, and assumptions about its data. Reusing that package can save training work, while a mismatch in image scale, subject matter, or permitted use can make it unsuitable. The practical question is whether it improves the target task on examples the team kept outside the adaptation process.
 
 ## Concept
 

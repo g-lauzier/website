@@ -14,12 +14,12 @@ image_alt: "Blue optical connections pass through individual apertures in layere
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 _Originally published on [Axal VC](https://axal.vc/articles/cybersecurity-and-zero-trust-systems)._
 
-A valid login should not provide unlimited access. A device on the office network should not be assumed safe. Zero trust starts with those two observations and asks a more precise question: should this identity, using this device, be allowed to perform this action on this resource now?
+A successful login identifies a user; the next request still needs an authorization decision. Reading a project file, changing an access rule, and exporting customer records carry different consequences, even within the same session. Zero trust brings the identity, device, requested action, resource, and current context into that decision instead of treating network location as sufficient assurance.
 
 For organizations using cloud services, remote work, SaaS tools, and APIs, that question is more useful than treating network location as a sufficient reason to trust a request. The objective is to reduce implicit trust and constrain the consequences when an account or system is compromised.
 

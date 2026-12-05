@@ -9,10 +9,10 @@ description: "What quantum computing threatens, how the main post-quantum crypto
 permalink: "/preparing-post-quantum-era/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Post-quantum cryptography addresses a migration problem: information protected today may need to remain confidential long after the systems that encrypted it have changed. Preparing means understanding which cryptographic components are exposed, what can replace them, and how to change those components without breaking the services that depend on them.
+A cryptographic migration has two clocks: how long the information must stay secret, and how long it takes to update the systems protecting it. Post-quantum preparation starts by connecting those clocks to actual services, keys, and owners. A list of new algorithms becomes useful when a team can show which component it will replace and how existing clients will keep working.
 
 *Revision note, November 2026: this article was originally published in 2022. The standards discussion below now includes NIST’s first three post-quantum standards, finalized in August 2024.*
 

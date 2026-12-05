@@ -14,10 +14,10 @@ image_height: 900
 image_alt: "Smoked-glass curves fan outward around a blue path, suggesting alternative financial futures."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2022/12/1-s2.0-S0378437119307277-gr2.jpg"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-A financial model becomes useful when it improves a decision under uncertainty. Generating more scenarios, forecasts, or investment ideas is only the beginning; the harder task is establishing which outputs deserve to influence capital allocation.
+A financial model earns its place when it changes a decision for an understandable reason. If a new collection-delay scenario brings a cash shortfall forward by a month, a treasurer can investigate the affected invoices and funding options. Its value comes from connecting a stated assumption to an action the team can assess.
 
 I use **generative finance** here as a descriptive term for applying generative and computational methods to financial research. It is not a single standardized discipline. The work overlaps with established quantitative finance: simulation, statistical modeling, optimization, and machine learning.
 
@@ -62,3 +62,5 @@ These benefits should be measured against a simpler baseline. If a complex gener
 The most credible applications will connect a model to a specific decision and a measurable standard of improvement. A scenario generator might be judged on coverage of relevant stress conditions. A research assistant might be judged on factual accuracy and analyst time saved. A trading model needs evaluation after fees, slippage, and realistic execution constraints.
 
 The opportunity is to make financial reasoning more explicit and testable. That requires more than convincing output: it requires a process for finding the model's errors before those errors become positions.
+
+My [worked example of a financial scenario engine](/financial-scenario-engines/) follows that process through a cash-flow stress test: preserve the original inputs, change payment timing and exchange rates, and explain why the financing question changes.

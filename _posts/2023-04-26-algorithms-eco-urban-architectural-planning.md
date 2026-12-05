@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_generative_urban_design_c04b2b0c-699a-4ec0-9cf5-4ac1a1bc7b9d-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A design can resemble a leaf, a branching river or a cellular pattern without performing well environmentally. The opportunity in generative planning is to explore alternatives systematically, then test them against the conditions of a real site.
 
-The design brief should make the desired outcomes explicit: daylight, shade, embodied material, access, drainage, energy demand or a combination of these. An algorithm needs those objectives and constraints before its output can be evaluated as more than an interesting form.
+Distinguish requirements from preferences in the design brief. A continuous accessible route can be a requirement every candidate must satisfy; additional summer shade can be a preference used to compare candidates that pass. Daylight, material use, drainage and energy demand then need their own measures. A high combined score should not conceal a failed requirement.
 
 ## Generative Art Algorithms: Nature's Blueprint
 

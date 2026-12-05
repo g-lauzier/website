@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/01825e05-3190-4e71-bd11-c31cff37a834_grid_0.webp"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Some prediction problems depend on relationships as much as on the properties of individual objects. A molecule has atoms and bonds. A transport network has stops and connections. A graph neural network (GNN) provides a way to learn from both the objects and their links.
 
-The important design choice comes before the neural network: **what should count as a node, an edge, and an input feature?** A powerful model cannot recover a meaningful relationship from an arbitrary graph simply because the data have been arranged as connections.
+Begin by defining the prediction and the information available when it must be made. Then choose **nodes, edges, and input features** that represent that information. For a transport model, a scheduled connection and an observed passenger transfer describe different relationships and may become known at different times. The graph should encode the task’s evidence rather than everything that can be connected.
 
 ## Understanding Graph Neural Networks
 

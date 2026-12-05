@@ -2,6 +2,7 @@
 layout: posts/post
 title: "Sector primitives: the rails, protocols, and engines I invest in"
 date: 2026-12-05 09:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["venture"]
 tags: ["sector-primitives", "investment-thesis"]
 permalink: "/sector-primitives/"
@@ -59,6 +60,18 @@ I use **Creative Tech** across several of the Expression sectors. A scene can be
 **Cybersecurity.** Remove a contractor's permission during an active session. Ask two application owners when the change takes effect and what evidence they can show afterward. The business opportunity depends partly on how much decision logic and audit work those teams can share. A buyer also needs to know who can restore legitimate access if that dependency goes down. [Authorization as a protocol](/authorization-as-a-protocol/)
 
 **Creative Tech.** Move one visual cue to a second venue. Keep its artistic intent fixed and change the projector layout. The operator's work reveals what survived the move, what had to be recalibrated, and which adjustments were specific to the building. Those distinctions matter both to the artist signing off the show and the producer paying for rehearsal. [Making live visuals portable](/portable-live-visuals/)
+
+## Follow the dependencies further
+
+The first four tests lead to more specific questions. I use these notes to examine what a customer would need before placing a reusable system inside an important workflow.
+
+| Dependency | What the next article examines |
+| --- | --- |
+| Financial calculations | [Replayable scenario engines](/financial-scenario-engines/): preserve the model and assumptions behind a liquidity decision. |
+| Evidence for AI answers | [Retrieval engines and evidence](/retrieval-engine-evidence/): distinguish finding a relevant passage from supporting the answer a user receives. |
+| Software delivery | [Verifying software provenance](/software-provenance-verification/): connect a deployed artifact to the build evidence a buyer accepts. |
+| Creative production | [Rights metadata through export](/creative-rights-metadata/): keep permissions and attribution usable as an asset changes form. |
+| Shared business data | [Data contracts](/data-contracts/): agree on what a number means and who acts when its definition changes. |
 
 ## What makes a primitive a business?
 

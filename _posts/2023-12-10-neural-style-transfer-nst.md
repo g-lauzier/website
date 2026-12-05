@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/generatedart_super_computer_image_processor_-ar_32_-v_4_777b2e40-5906-4a23-868b-6976fb0cc7ee-3.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Neural style transfer creates an image that balances two references: the structure of a content image and visual statistics drawn from a style image. A photograph can retain a recognizable composition while taking on a different texture or palette.
 
-The method is useful to artists because that balance is adjustable. It is also limited: a statistical representation of style does not capture an artist’s intention, historical context, or every aspect of a composition. Understanding what the model measures makes it easier to use deliberately.
+To control the result, distinguish two procedures: optimizing the pixels of one image against fixed features, and running a transformation network trained in advance. They offer different kinds of control and different costs per image. Both depend on a statistical representation of style, which captures only part of what an artist might mean by the word.
 
 ## Basic Concept of Neural Style Transfer (NST)
 

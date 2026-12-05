@@ -13,6 +13,7 @@ image_width: 1600
 image_height: 900
 image_alt: "Two parallel strips of punched paper beneath a metal guide on a green desk."
 image_caption: "AI-generated editorial illustration."
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A merchant sells two orders for a total of €1,200. The next credit on its bank statement is €1,096. The customer receipts are green, the payout is marked complete, and the bookkeeper still has a €104 question. Anyone evaluating payment infrastructure should sit with that bookkeeper. The answer reveals whose record the business can rely on and how much work the system has left for a human.
@@ -39,7 +40,7 @@ Return to the hypothetical merchant. Assume one processor, one currency and a si
 
 The processor balance represented by these entries returns to zero. The merchant's bank balance rises by €1,096. The bookkeeper can explain all €104 of the difference without altering either sale. Keeping the refund attached to its original order also prevents the commercial team from mistakenly counting it as a return on today's sales.
 
-The trace matters even when the arithmetic works. Two batches can settle for the same amount. Match the payout reference, currency and destination account as well as the amount, and retain the itemized breakdown. Stripe documents this pattern for automatic payouts and identifies a different reporting route for merchants using manual payouts. [Stripe payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation)
+The trace matters even when the arithmetic works. Two batches can settle for the same amount. In a larger batch, a missing €80 sale could also be concealed by a missing €80 refund in the same reconciliation. Match individual records before accepting the total: payout reference, currency, destination account and itemized movements. Stripe documents this pattern for automatic payouts and identifies a different reporting route for merchants using manual payouts. [Stripe payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation)
 
 ## When the receipt arrives twice
 

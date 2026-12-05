@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/generatedart_Monte_Carlo_Simulation_Finance_37395abb-80e4-4b6b-a5ca-465ee649e98d-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Monte Carlo simulation estimates outcomes by repeatedly sampling from a model. In finance, that can mean generating price paths, valuing a payoff, or measuring how a portfolio behaves under uncertain conditions.
@@ -143,7 +143,7 @@ Include the execution mechanism: spreads, fees, latency, market impact, and fail
 
 A useful process combines simulated distributions with deliberately adverse scenarios. Vary parameters, dependence assumptions, liquidity, and recovery rates. Report how the decision changes, not only the average result.
 
-Rare events require particular care. If an event has very low probability under the model, a modest number of ordinary samples may never produce it. The absence of an event in a run is not evidence that its risk is zero.
+Rare events require particular care. Suppose an event has a probability of 0.1% in each independent simulated trial. Across 1,000 trials, the model's probability of observing none is `0.999^1000`, about 36.8%. A run with no occurrences is therefore quite plausible even when the modeled risk is positive. The calculation concerns that assumed model; it does not establish the event's real-world probability.
 
 ### Portfolio Optimization
 

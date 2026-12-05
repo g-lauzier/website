@@ -9,12 +9,12 @@ description: "Two defined-payoff options structures compared through worked ETH 
 permalink: "/iron-condor-butterfly-spread/"
 image_width: 1456
 image_height: 816
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 An iron condor and a butterfly can both express a view that an asset will finish near a price range or target. Their payoff shapes are different: a credit iron condor has a wider region of maximum profit, while a standard long butterfly reaches its maximum at one middle strike.
 
-The distinction becomes clear when the premium is included. Being right about the final price is not enough if the structure costs too much to enter or cannot be settled as expected.
+Compare them in a fixed order: list the legs, calculate the net premium, then evaluate settlement prices below, inside and above the target region. The hypothetical tables below use that sequence. They show how the premium moves the break-even prices and why an attractive target payoff must still be checked against execution and settlement terms.
 
 ## Options Trading: A Quick Primer
 

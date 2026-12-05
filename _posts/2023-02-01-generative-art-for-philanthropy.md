@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_generative_art_philanthropy.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A generative artwork can do two useful things for a charitable cause: raise money and help people understand the work being funded. Neither happens automatically. The artistic idea, the fundraising arrangement and the account of where the money goes need to reinforce one another.
@@ -33,7 +33,7 @@ A hypothetical edition makes the distinction visible. If 80 prints sell for €5
 
 Consider a hypothetical print series based on the number of meals distributed by a food bank. Each mark could represent a fixed quantity, while color distinguishes months. That mapping lets viewers connect the visual result to an activity they can understand.
 
-The description should also explain what the data does not show. Meals distributed are an activity measure; they do not, by themselves, establish how much hunger was reduced. Missing periods, changed counting methods and repeated beneficiaries can all affect interpretation.
+Keep the fundraising account separate from the account of the cause’s impact. The edition’s sales and donation transfer can be documented directly. The food bank’s meal count describes an activity; understanding how much hunger was reduced requires further evidence. A buyer should be able to follow both accounts without mistaking a colorful representation of meals for a measured social outcome.
 
 Use aggregated information where possible. The artwork does not need individual donors’ names, recipients’ addresses or sensitive personal stories to communicate a collective effort. If people’s stories are included, their involvement should be a deliberate part of the collaboration.
 

@@ -14,12 +14,12 @@ image_height: 900
 image_alt: "A blue bridge connects three different sculptural networks of cubes, loops and lattice."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/crypto-interoperability.jpg"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A blockchain can verify its own rules without automatically knowing what happened on another network. Interoperability is the set of mechanisms that lets one system act on information from another: a payment, a locked asset, a governance decision, or a message.
 
-The difficult part is not transporting bytes. It is deciding why the destination should believe them, when they are final enough to use, and what happens if the source later becomes unavailable or changes its history.
+A destination that receives a message saying “release 100 units” needs evidence that the source authorized that action. It must also bind the instruction to the intended asset and recipient, decide when the source record can be relied on, and remember whether it has already acted. Those checks turn message transport into a financial connection.
 
 Three questions organize the subject. **What is moving?** A native asset, a representation, or an instruction? **What verifies the message?** A consensus proof, a validator committee, or an external service? **What happens on failure?** A refund, a delayed exit, or an unresolved claim? Answering these makes different interoperability products easier to compare.
 

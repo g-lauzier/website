@@ -9,10 +9,10 @@ description: "How generative art can translate light, vibration, and chemical me
 permalink: "/expanding-human-perception/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Generative art can make phenomena accessible that our senses cannot detect directly. A sensor measures something; a rule translates the measurement; an image, sound, or physical response makes the result perceptible. The artistic opportunity lies in that translation.
+A temperature reading can become a band of color, a pulse of sound, or a vibration in the hand. Generative art builds these translations from three parts: a measurement, a mapping rule, and an output a visitor can perceive. Examining each part reveals what the work communicates and where the artist has introduced an interpretation.
 
 This does not give a viewer a new biological sense. It creates a representation, with choices about scale, emphasis, and meaning. An infrared image and a sound generated from temperature data can describe the same environment while making different aspects of it noticeable.
 

@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How DeFi changes traditional financial markets"
 date: 2024-07-04 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["market", "tokenomic"]
 post_image: "/assets/images/analysis-defi-impact.webp"
@@ -22,7 +22,7 @@ My interest is in where these mechanisms improve a financial service and where t
 
 DeFi includes on-chain trading, collateralized lending, derivatives, asset management, and other services implemented partly through smart contracts. The degree of decentralization varies. A protocol can have public contracts while depending on a concentrated group of governance voters, an upgrade administrator, a centralized interface, or an external price feed.
 
-This matters when interpreting growth. Total value locked measures the value attributed to assets deposited in selected contracts under a particular methodology. It can change with asset prices and does not, by itself, measure unique users, useful credit creation, or net capital entering an ecosystem. Assets reused across protocols also complicate aggregation.
+This matters when interpreting growth. Total value locked measures the value attributed to assets deposited in selected contracts under a particular methodology. Imagine a contract holding 1,000 tokens: a price rise from €10 to €20 doubles its measured value from €10,000 to €20,000 while its token balance stays unchanged. Separate price effects from deposits and withdrawals before inferring adoption. Assets reused across protocols also complicate aggregation, and the total alone reveals neither unique users nor useful credit creation.
 
 Historical reports need historical framing. In its [February 2023 assessment](https://www.fsb.org/2023/02/the-financial-stability-risks-of-decentralised-finance/), the Financial Stability Board described DeFi as largely serving activity within crypto markets and judged its links to traditional finance limited at that time. That finding provides context for this article's original 2024 publication; it is not a measurement of today's market.
 

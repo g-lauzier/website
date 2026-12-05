@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_Tokenisation_d57532fa-8dca-4258-ac6a-14876f10ddcc-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Intellectual property can generate value through licensing, sale, or use in a business. Tokenization offers another way to represent and administer an interest in that value. The critical question is what the token holder actually receives.
 
-A token might represent a license, a claim on specified revenue, or an interest held through a legal structure. These are not interchangeable. Before discussing liquidity or fractional ownership, define the right and the mechanism that connects it to the token.
+Start with a sentence the holder can use: “This token lets me display this work,” or “This token gives me a specified share of these receipts.” Then identify who owes that permission or payment and which agreement establishes it. A license, a revenue claim and an ownership interest lead to different obligations, even when the tokens use the same technical interface.
 
 ## Tokenization of Intellectual Property: An Overview
 

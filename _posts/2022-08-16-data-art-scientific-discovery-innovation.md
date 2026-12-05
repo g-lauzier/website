@@ -9,14 +9,14 @@ description: "Data-driven art can make patterns tangible and open new questions.
 permalink: "/data-art-scientific-discovery-innovation/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A dataset can be correct and still be difficult to grasp. Its scale may be unfamiliar, its relationships hidden in rows, or its consequences remote from everyday experience. Data-driven art offers ways to make those relationships perceptible through image, movement, sound and interaction.
 
 That is a useful contribution to discovery and communication, but it needs a clear boundary. An artwork can suggest a question, reveal a pattern or draw attention to an overlooked experience. It does not establish a scientific explanation simply by making the result compelling. The evidence still depends on the data, the analysis and the ability to test an interpretation.
 
-Several different practices sit under the broad label of data-driven art. They should be distinguished before assessing their value.
+To read a data-driven work, I start with three questions: what was observed, how was it transformed, and what is the viewer being invited to conclude? The examples below put different weight on each question. A map of recorded flights, a montage organized by time and an image sampled from a trained model have different relationships to evidence.
 
 Aaron Koblin’s [Flight Patterns](https://www.aaronkoblin.com/work/flightpatterns/) plots North American air traffic using FAA data and Processing. Here, recorded movement is mapped into a visual form. The design makes a large system visible, while choices about color, time and geographic coverage shape what the viewer sees.
 

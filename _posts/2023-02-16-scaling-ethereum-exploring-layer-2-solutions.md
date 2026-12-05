@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_Ethereum_Rollups_speed.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Scaling Ethereum means making more activity possible without making independent verification prohibitively expensive. Moving execution away from mainnet can reduce the work each Ethereum node must perform, but the security result depends on how that activity is checked and how users can recover their funds.
 
-The useful distinction is between **execution**, **data availability**, and **settlement**. Where do transactions run? Where can someone obtain the data needed to verify them? Which system decides the final state? Two networks can offer similar fees while giving very different answers.
+Three responsibilities make the comparison clearer. **Execution** computes the state change. **Data availability** makes the information needed to check or reconstruct that change accessible. **Settlement** determines which state is accepted under the system's rules. Locate each responsibility before comparing fees: a cheap transfer can still depend on an operator for verification or recovery.
 
 This article began as a 2023 overview. The distinctions below are enduring design principles; the maturity, permissions, and withdrawal procedures of individual deployments need to be checked separately.
 

@@ -9,10 +9,10 @@ description: "A practical approach to AI ethics: define the purpose, examine dat
 permalink: "/ethical-guidelines-ai/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-AI ethics becomes useful when it changes a decision: which problem to automate, which data to collect, which errors are acceptable, and who can stop a system that is causing harm. Principles such as fairness, privacy, and accountability need to be translated into choices a team can explain and review.
+An AI guideline earns its place when someone can use it to change a decision. It should help a team choose which task to automate, justify the data it collects, investigate an error, or stop a system that is causing harm. Fairness, privacy, and accountability need an owner, a practical procedure, and evidence that the procedure works.
 
 The starting point is the people affected. A tool that recommends a song and a tool that influences access to a job do not warrant the same tolerance for error. Assess the consequences of a wrong output before choosing the model or defining a success metric.
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_generative_floor_art_public_space_2f5f2fc1-ab95-42cb-a862-73f3bb7fe710-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Generative art can give a floor a pattern that responds to the proportions and movement of a room. The practical challenge is to translate a digital composition into a surface people can walk on, clean and maintain. A visually successful design still needs to work as a flooring system.
@@ -39,7 +39,7 @@ Epoxy products are not interchangeable. For example, [Sika’s Sikafloor-264 doc
 
 One set of rules can fit a composition to several rooms if the fabrication files preserve the scale of the pattern. Consider a corridor assembled from six stencil panels. Mark where a line crosses each joint and print neighboring edges together on a full-scale test strip. A mismatch there can be fixed before the crew cuts the remaining panels. Keep the approved panel files so a later repair can reproduce the adjoining geometry.
 
-Those advantages come with tradeoffs. Fine details increase fabrication and registration work. A glossy finish can change how a pattern is perceived under different lighting. Strong contrast may compete with wayfinding, and a complex pattern may make a localized repair more visible.
+Evaluate the sample from the positions people will use: entering through the doorway, walking along the corridor and looking down at a joint. Fine detail increases cutting and registration work; finish and lighting alter contrast; a repaired panel has to meet the neighboring pattern. These observations give the team specific reasons to simplify or reposition the design before installation.
 
 Durability and maintenance depend on the complete coating system, use conditions and installation. Concrete, wood and existing tile should not be treated as equally suitable substrates without a project-specific assessment.
 

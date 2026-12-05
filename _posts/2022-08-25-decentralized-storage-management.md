@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How Decentralized Storage is Transforming Data Management"
 date: 2022-08-25 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: []
 post_image: "/assets/images/decentralized-storage-management.webp"
@@ -12,7 +12,7 @@ image_width: 1408
 image_height: 768
 ---
 
-Decentralized storage changes who can hold and serve a file. Instead of depending on one storage operator, a system can distribute data among independently operated nodes. The useful question is what this arrangement lets you verify, survive, or control that you could not before.
+If the company serving your files disappears, what would you need to recover them? A decentralized storage design can distribute custody among independently operated nodes. Its value depends on whether you can actually locate a surviving copy, verify its contents, and retrieve it without the missing operator's help.
 
 Distribution alone does not guarantee privacy, permanence, or low cost. Those properties depend on encryption, redundancy, incentives, and the people operating the nodes. A credible storage design needs to explain each of them separately.
 
@@ -24,7 +24,7 @@ Keeping several copies can allow a file to remain available when one node fails.
 
 This distinction also makes comparisons with conventional cloud storage more useful. A centrally operated service can distribute data across many machines and locations. *Distributed* describes the technical arrangement; *decentralized* describes how control is shared. They are related, but they are not interchangeable.
 
-For an archive, ask who detects a missing replica, who pays to replace it, and whether restoration has been tested. For an interactive application, also measure the time needed to discover a provider and retrieve an object after a failure.
+For an archive, ask who detects a missing replica, who pays to replace it, and whether restoration has been tested. Count the dependencies shared by the supposedly independent copies: a payment account, gateway, encryption key, or administrator can still become a common point of failure. For an interactive application, also measure the time needed to discover a provider and retrieve an object after a failure.
 
 ### Content addressing makes integrity easier to check
 

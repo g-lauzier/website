@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_pikachu_saving_the_planet_6b5ee2d4-f95d-4cb6-9c77-094292beb042.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 The GO Raiding project began with a concern about who could continue participating in Pokémon GO after the April 2023 remote-raid changes. The responses strengthened my view that access deserves a more explicit place in game policy, alongside engagement and revenue.
@@ -25,7 +25,7 @@ The [survey archive](https://goraiding.com) includes player ratings, comments an
 
 Remote participation can matter to people without a nearby raid community, players with mobility constraints and those balancing play with childcare. A design that works well for a group in a walkable city may create barriers for someone in a different situation.
 
-My recommendation is to examine those situations directly. Invite affected players into research, describe the tradeoffs being tested and evaluate whether proposed alternatives preserve a practical way to take part. Rewarding local play and maintaining remote access need to be considered together.
+My recommendation is to test alternatives with players facing each of those constraints. For each proposed rule, ask whether a player can assemble a group, reach the raid or join remotely within the time they actually have. Report which situations improved and which remained blocked. An increase in total attendance would then be one result of the test, alongside evidence about who could participate.
 
 ## Measure the environmental question
 

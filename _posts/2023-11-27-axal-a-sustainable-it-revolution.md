@@ -2,7 +2,7 @@
 layout: posts/post
 title: "AXAL: connecting computing, energy, and agriculture"
 date: 2023-11-27 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["agriculture-integration", "axal", "community-resilience"]
 post_image: "/assets/images/writing/axal-a-sustainable-it-revolution.webp"
@@ -25,7 +25,7 @@ When I introduced the project in 2023, the ambition was to connect local IT infr
 
 AXAL brings several infrastructure decisions into the same discussion: where computing capacity is placed, how it is powered, where its heat goes, and who operates the services around it. The goal is to make those decisions work together within a local setting.
 
-A successful system would need more than compatible equipment. It would need a match between energy supply, computing demand, useful heat demand, and the people responsible for maintenance.
+A successful system would need a match between energy supply, computing demand, useful heat demand, and the people responsible for maintenance. A greenhouse's heating schedule and a computing customer's service requirements may diverge. The operating plan must explain where heat goes when it is unwanted, how the greenhouse is heated during a server outage, and who pays for both arrangements. Those decisions determine whether the connection remains useful throughout the year.
 
 ## Key Features of AXAL
 

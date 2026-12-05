@@ -14,7 +14,7 @@ image_height: 900
 image_alt: "Charcoal filaments from a sweeping sculptural stroke unfold into a blue geometric lattice."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/flat-abstract-glitched-generative-art.jpg"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Generative art begins with a process capable of producing outcomes. The artist may define rules, choose inputs, build a system, select results or shape the conditions in which the work unfolds. The creative decisions remain human decisions even when the artist does not place every mark or specify every sound.
@@ -90,7 +90,7 @@ Credit also extends beyond the visible interface. A library author, a dataset co
 
 The artist’s contribution may reside in a system that produces many acceptable results, rather than in a single selected object. That raises questions about what constitutes the work: the generator, an edition of outputs, the live behavior or a particular performance.
 
-Those questions can sharpen the experience of looking. A fixed image might be read as one sample from a wider possibility space. A changing installation might be understood as a set of conditions that remains recognizable through continuous variation.
+Compare three possible editions of the same process: one selected print, a saved animation and a generator a visitor can run. The print fixes one outcome; the animation fixes a sequence; the generator preserves a capacity for variation. Naming which one is being exhibited or collected makes the artist’s decisions, and the audience’s remaining choices, easier to understand.
 
 The challenge to authorship is therefore not simply that a machine makes the result. It is that the artist’s choices can operate at a different level, and the work may ask its audience to attend to that level.
 

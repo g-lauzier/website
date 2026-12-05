@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Leadership Within the Banking Industry"
 date: 2023-09-05 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["autonomy", "banking-industry"]
 post_image: "/assets/images/writing/leadership-banking-industry.webp"
@@ -19,7 +19,7 @@ original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/0
 
 Leadership in banking is tested when speed, client needs, and risk pull in different directions. During growth or restructuring, a leader must make the decision process clear enough for people to act and strong enough for uncomfortable information to reach the right person.
 
-Autonomy, responsibility, initiative, and resilience are useful principles only when they change how the institution operates. Each needs a practical expression.
+Four principles help make that possible: autonomy, responsibility, initiative and resilience. Their value becomes visible in ordinary handovers. The next person should know which decision was made, who had authority to make it, what evidence supported it and which unresolved risk still needs an owner.
 
 ## Autonomous Decision-Making
 

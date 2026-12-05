@@ -14,10 +14,10 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_decentralized_technology_e76d26a0-f98e-468a-880d-f3ace508692e-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Web3 is a proposal about how online services could distribute control. Its central idea is that users should be able to hold assets, carry identity or reputation between services, and participate in shared systems without depending entirely on one platform operator.
+What can a user keep doing when an online service closes? Web3 approaches that question through shared records, user-held keys and interfaces that other applications can implement. Its promise is practical control over assets and participation beyond the company that first supplied the website. That promise needs to survive changes of client, operator and infrastructure.
 
 That is a direction of development, not an inevitable replacement of the existing web. A useful assessment asks which decisions users can actually make, which dependencies remain, and whether the added complexity improves the service.
 

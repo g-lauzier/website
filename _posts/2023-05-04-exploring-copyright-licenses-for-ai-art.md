@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_AI_Art_legal_7eb6dc1b-01e6-43b2-8108-efad70ae1228-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Choosing a license for AI-assisted art starts with identifying what can be licensed. A file may combine human-authored composition, generated imagery, licensed source material and edits made by several people. Those elements do not necessarily have the same rights holder or legal status.
@@ -23,7 +23,7 @@ The answer also depends on jurisdiction. In the United States, the [Copyright Of
 
 ## Standard licenses and the rights behind them
 
-A public license can make permitted reuse clear when the licensor controls the relevant rights. For example, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) allows sharing and adaptation, including commercial use, subject to attribution and its other terms. It is a broad permission, not a mechanism for negotiating a different fee with every reuser.
+A public license can make permitted reuse clear when the licensor controls the relevant rights. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) allows sharing and adaptation, including commercial use, subject to attribution and its other terms. Its grant is irrevocable while users comply with those terms. Identify the covered material before publishing the license: a later decision to sell an exclusive edition cannot withdraw permissions already granted under CC BY.
 
 Creative Commons explains that its licenses operate through copyright and related rights. Applying one [does not create rights in material that lacks them](https://creativecommons.org/faq/). Nor does it clear rights belonging to someone else. The terms of an AI service, a source-image license, privacy or personality rights, and the intended use may need separate consideration.
 

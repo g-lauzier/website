@@ -9,7 +9,7 @@ description: "Noctune brought my music videos, event reports and artist photogra
 permalink: "/noctune-a-nightlife-and-music-videos-website/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 I founded Noctune in 2012 to produce music videos and artist photography. The website brought that work together through event reports, artist profiles, DJ mixes, articles, and video and photo galleries.
@@ -18,7 +18,7 @@ During 2012, I attended and filmed more than 50 electronic music events and club
 
 ## Production and publishing
 
-My work ran from coordinating with artists and organizers to photography, steadicam filming, editing and motion graphics. I also designed and developed the site where the finished pieces appeared. The [Lake Parade edit](/d-club-geneva-lake-parade/) is one example of how roles varied from film to film.
+My work across Noctune included coordination with artists and organizers, photography, steadicam filming, editing and motion graphics, as well as designing and developing the website. The credits belong at project level because my role varied. For the [Lake Parade film](/d-club-geneva-lake-parade/), for example, a collaborator supplied the footage and I handled the edit.
 
 The production tools included DSLR cameras, on-camera LED lighting, Final Cut Pro, After Effects, Illustrator, Photoshop and Cinema 4D. I built the website with WordPress, PHP, MySQL, JavaScript and Bootstrap.
 

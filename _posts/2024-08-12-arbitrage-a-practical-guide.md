@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Arbitrage - A Practical Guide"
 date: 2024-08-12 00:00:00 +0000
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["strategy", "tokenomic"]
 post_image: "/assets/images/arbitrage-a-practical-guide.webp"
@@ -12,7 +12,7 @@ image_width: 1408
 image_height: 768
 ---
 
-<span id="table-of-contents" aria-hidden="true"></span>A price difference between two decentralized exchanges is a starting point for analysis. Profit depends on the amounts a trade can actually execute, the fees it incurs, and whether the opportunity still exists when the transaction is included.
+<span id="table-of-contents" aria-hidden="true"></span>A 0.4% gap between two displayed prices can disappear under two 0.3% swap fees before gas is paid. DEX arbitrage therefore starts with a complete round trip at a specified size: how much of the starting asset returns, under which pool state, and after which costs? The worked calculation below follows those amounts through both trades.
 
 This guide explains the mechanics of DEX arbitrage and a disciplined way to evaluate it. The numerical examples are hypothetical. They illustrate the calculation rather than returns from a live strategy.
 

@@ -9,10 +9,10 @@ description: "A practical introduction to DeFi: how lending and trading work, wh
 permalink: "/the-basics-of-defi/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-DeFi moves parts of financial activity into software that people can inspect and interact with on a blockchain. A user can swap tokens, supply liquidity, or borrow against collateral through a wallet. The interesting change is how these services are coordinated—and who remains responsible when something goes wrong.
+DeFi lets a wallet interact with financial rules recorded in smart contracts: swap assets, supply liquidity or borrow against collateral. To understand a service, follow the assets through one complete operation. Identify what the user transfers, what claim or debt they receive, and which conditions govern getting their funds back.
 
 The term covers systems with very different levels of decentralization. Open access to a contract does not mean that its interface, price feed, stablecoin issuer, or upgrade keys are equally open. Understanding those dependencies is part of understanding the product.
 

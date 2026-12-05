@@ -14,14 +14,14 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_generative_art_exhibition_2195b493-43f9-4622-942a-e5f2683a745f-2.png"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 For [GeneratedArt](https://generatedart.com), I wanted to understand the system behind a work as well as the result. The selection framework I set out in 2023 focused on artists who developed generative processes or made a substantial creative contribution through data and collaboration.
 
 That focus is a curatorial choice. It does not make other forms of digital art less valuable. It identifies the kind of practice the project was designed to examine: work whose rules, inputs and variations can be explained, discussed and adapted with the artist.
 
-A convincing application does not need the most complex algorithm. It needs a clear account of what the artist contributes and why the chosen process matters to the work.
+A useful submission connects three pieces of evidence: an output, the process that produced it and the artist’s account of the decisions that matter. For a changing work, include a short recording or a small set of variations so the reviewer can see what remains consistent. Complexity is only useful when it serves that account.
 
 ## Selection Criteria for GeneratedArt Candidates
 

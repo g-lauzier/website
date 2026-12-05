@@ -13,17 +13,18 @@ image_width: 1600
 image_height: 900
 image_alt: "A board with a heat sink connects by a blue cable to a waveform display."
 image_caption: "AI-generated editorial illustration."
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A curator photographs a ceramic vessel and searches a museum catalog for visually related objects. Elsewhere, a collections team has just digitized 300,000 photographs and needs to make them searchable by morning. The same image encoder could serve both teams. The curator will feel every pause before the first result. The collections team cares whether every photograph is ready when the doors open.
 
-When a founder describes an inference engine as an investment opportunity, I would like to see these two jobs run side by side. An inference engine executes a trained model on new inputs. The case for owning one is strongest when its engineering improves the work of several applications and its customers can measure the improvement. That is the question behind my [sector primitives thesis](/sector-primitives/).
+An inference engine executes a trained model on new inputs. To evaluate one, I would ask the founder to run both jobs and separate time spent executing the model from time spent decoding images, moving data, and writing the search index. The customer needs a completed search or catalog; that makes the full workflow the test of whether better model execution creates a valuable [sector primitive](/sector-primitives/).
 
 ## Agree on what counts as a useful result
 
 Start with an evaluation set the collections team recognizes. Include photographs shot under different lighting, damaged pieces, and objects with similar shapes but different decoration. Ask curators to mark which neighbors would be useful for each query. Keep a separate set for the final comparison. Publish how relevance was judged, since specialists can reasonably disagree about what belongs together.
 
-Hold the image preprocessing, encoder weights, index, and retrieval settings fixed while comparing runtimes. Otherwise an apparent speed gain might come from a smaller image, a different model, or a change in the search index. Measure the share of queries with a relevant result among the first five. Inspect the groups that matter to the museum as well as the overall score. An engine can process a collection quickly while returning poor matches for every damaged object. [My transfer learning guide explains the preprocessing and evaluation choices.](/the-power-of-transfer-learning-in-modern-ai/)
+Hold the image preprocessing, encoder weights, index, and retrieval settings fixed while comparing runtimes. Otherwise an apparent speed gain might come from a smaller image, a different model, or a change in the search index. Measure the share of queries with a relevant result among the first five. Inspect the groups that matter to the museum as well as the overall score. An engine can process a collection quickly while returning poor matches for every damaged object. [My transfer learning guide explains the preprocessing and evaluation choices.](/the-power-of-transfer-learning-in-modern-ai/) If the search application also writes an explanation of a match, evaluate that explanation separately: a relevant image does not establish every claim in its generated description. [The evidence test for retrieval engines](/retrieval-engine-evidence/) develops that distinction.
 
 ## Replay the two jobs
 

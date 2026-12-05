@@ -16,10 +16,10 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Noctune on Vimeo"
 image_source: "https://vimeo.com/48711461"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/flyer_front_17907-scaled.jpg"
-last_modified_at: 2026-12-05 10:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Despite the name “1er Août,” the fourth People in the City took place on July 31, the eve of Swiss National Day. I filmed, edited and color-corrected the 2012 Noctune report on Lausanne’s Esplanade du Flon.
+I filmed, edited and color-corrected Noctune’s report from the fourth People in the City on Lausanne’s Esplanade du Flon. The event took place on July 31, 2012, the eve of Swiss National Day; “1er Août” is the name retained in the film and this archive entry.
 
 The pool, food stalls, bars and lounge areas gave the audience places to gather away from the stage. Jugglers and fortune tellers joined the event’s circus theme. Those details locate this particular night more precisely than a sequence of performers alone.
 
