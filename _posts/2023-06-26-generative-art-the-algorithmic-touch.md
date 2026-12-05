@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/generatedart_fractal_art_7eeffb8b-eb2b-4e45-b8c2-9ac36d7d9c35-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Generative art starts with a choice about behavior. Do you want branching growth, smooth variation, coordinated motion, a learned image distribution or a set of tiles that fit together? Different algorithms answer different questions.
@@ -31,7 +31,7 @@ For an artist, the useful controls include iteration limits, scale, sampling and
 
 A cellular automaton updates discrete cells according to rules involving their current state and a neighborhood. In Conway’s Game of Life, a simple set of rules can produce persistent, moving or disappearing patterns.
 
-The initial state, neighborhood and update rule are central artistic decisions. A changing pattern does not require each cell to have a global plan. When implementing a synchronous model, calculate the next state from a consistent previous state; updating cells in place can change the intended behavior.
+Try the three-cell blinker on an otherwise empty Game of Life grid. Three live cells in a horizontal line should become three in a vertical line centered on the same cell, then return to the original row. Compute each generation from a separate copy of the previous one. Updating cells as you scan the grid lets later cells see a partially updated neighborhood. This tiny comparison catches a change in the rules before it disappears inside a larger animation.
 
 ## Noise Functions
 
@@ -87,7 +87,7 @@ The model is only as meaningful as its assumptions. A visually persuasive crowd 
 
 [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse) is a constraint-based method for constructing patterns from permitted local arrangements. The original implementation learns small patterns from an example and propagates constraints while choosing among remaining possibilities.
 
-Despite its name, it does not perform quantum computation. It can also encounter contradictions and need a restart or other recovery strategy. The artistic work includes designing the tiles or examples and deciding which adjacencies are allowed.
+Suppose a tile can connect to a doorway only on its north edge. A selection that leaves the only remaining doorway on its south edge may eventually leave a cell with no legal tile. Keep a record of the input tiles, allowed neighbors and seed for a failed run. Changing the actual adjacency rule and rerunning that case gives the artist more control than repeatedly discarding unfinished outputs.
 
 ## Chaos Theory
 

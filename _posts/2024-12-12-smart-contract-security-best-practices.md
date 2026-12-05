@@ -9,7 +9,7 @@ description: "A practical review of contract risks, from reentrancy and permissi
 permalink: "/smart-contract-security-best-practices/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Smart-contract security begins with the rules a system is supposed to enforce. Which assets can move, who can authorize a change, and which external information must be trusted? An implementation can behave exactly as written and still expose funds if those rules are incomplete.
@@ -65,7 +65,7 @@ Use maintained libraries where they fit, but inspect their assumptions and confi
 
 Combine ordinary tests with fuzzing, invariant testing, static analysis, and independent review appropriate to the system’s value and complexity. Formal verification can check specified properties under a model; it cannot supply an omitted business requirement.
 
-A useful test suite covers failures as well as success: rejected roles, stale data, zero and boundary values, malicious callbacks, and unavailable dependencies. Keep the failing case that motivated a fix as a regression test.
+Use a real obligation to specify the test. In an escrow holding one deposit, the parties may agree that a release pays the seller and a refund pays the buyer. Once either succeeds, the other must cease to be available for that deposit. A regression test can exercise both permitted endings separately and verify the recorded balance and status after each. Add failure cases for a rejected role, a paused dependency, or an unavailable price feed where those conditions apply. Preserve the case that prompted a fix so the same obligation is checked on later releases.
 
 ## Additional Considerations and Unexpected Details
 

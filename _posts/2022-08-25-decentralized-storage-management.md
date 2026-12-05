@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How Decentralized Storage is Transforming Data Management"
 date: 2022-08-25 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: []
 post_image: "/assets/images/decentralized-storage-management.webp"
@@ -36,7 +36,7 @@ That makes content addressing useful for distributing public datasets, software,
 
 A file identifier is not a storage guarantee. In IPFS, cached data can be removed during garbage collection. [Pinning](https://docs.ipfs.tech/concepts/persistence/) asks a node to retain it; long-term availability still depends on that node, its backups, and the arrangements that keep it running.
 
-A project should therefore define a retention plan: maintain its own copies, use independent providers where appropriate, monitor retrieval, and keep enough information to migrate. Paying once, uploading once, and forgetting the file is not a preservation strategy.
+A gallery keeping a digital edition can test its retention plan before opening night. Give a second operator the content identifier, make the usual gateway unavailable, and ask them to retrieve and verify the work from an independent copy. Record the time it takes and who can renew storage when the original account is closed. That exercise tests what a future curator will actually inherit.
 
 ### Privacy needs an explicit design
 

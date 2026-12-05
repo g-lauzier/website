@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_AI_Art_legal_7eb6dc1b-01e6-43b2-8108-efad70ae1228-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Choosing a license for AI-assisted art starts with identifying what can be licensed. A file may combine human-authored composition, generated imagery, licensed source material and edits made by several people. Those elements do not necessarily have the same rights holder or legal status.
@@ -27,7 +27,7 @@ A public license can make permitted reuse clear when the licensor controls the r
 
 Creative Commons explains that its licenses operate through copyright and related rights. Applying one [does not create rights in material that lacks them](https://creativecommons.org/faq/). Nor does it clear rights belonging to someone else. The terms of an AI service, a source-image license, privacy or personality rights, and the intended use may need separate consideration.
 
-Keep a record of the process: source files, permissions, model or service used, collaborators and significant human edits. That record helps explain the scope of the proposed license without claiming certainty the process cannot support.
+For a commission, keep the layered source file alongside the delivery image and an inventory of the elements a client receives. Take a poster with a licensed photograph, generated scenery and lettering drawn by a collaborator. Record the photograph’s terms, the service used for the scenery and the lettering credit separately. Before promising a new use such as a merchandise edition, the parties can see which permissions need checking.
 
 ## Custom Licensing Agreements
 

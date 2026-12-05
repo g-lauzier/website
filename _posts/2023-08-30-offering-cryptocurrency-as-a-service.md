@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/08/generatedart_crypto_as_a_service_81d358a8-5545-4b22-845b-767a0d7aed80-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 For a smaller bank, cryptocurrency services can be a way to serve a specific client need. They are also an operating commitment: custody, execution, customer support, compliance, and incident response must work together. The decision should begin with a defined service and a credible business case.
@@ -57,7 +57,7 @@ Model revenue at the service level. Custody fees, transaction charges, and any r
 
 Staking rewards are not equivalent to deposit interest. The underlying asset can lose value, rewards can vary, and access may be delayed by unstaking rules. Clear disclosure is part of the product, not an appendix to the sales pitch.
 
-A useful pilot establishes whether the bank can deliver the intended experience at an acceptable cost before committing to a broader offering.
+Put numbers on a hypothetical custody pilot. At €8 of monthly fee income per active account and €3 of variable cost, each account contributes €5 toward fixed costs. A service with €10,000 of monthly fixed operating costs therefore needs 2,000 active accounts to cover them, before capital costs and exceptional losses. The bank can test the three assumptions separately through willingness-to-pay interviews, a provider quotation and timed support cases.
 
 ## Operational Efficiency
 

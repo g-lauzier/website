@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_Ethereum_Rollups_speed.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Scaling Ethereum means making more activity possible without making independent verification prohibitively expensive. Moving execution away from mainnet can reduce the work each Ethereum node must perform, but the security result depends on how that activity is checked and how users can recover their funds.
@@ -27,7 +27,7 @@ This article began as a 2023 overview. The distinctions below are enduring desig
 
 An Ethereum layer 2 derives important security properties from Ethereum. A separate chain connected by a bridge does not automatically qualify. [Ethereum's scaling documentation](https://ethereum.org/developers/docs/scaling/) distinguishes rollups, channels, and other approaches by how they move work away from the base layer.
 
-The overall cost is broader than the fee on a single transfer. Depositing, withdrawing, obtaining the required gas token, and moving between networks can all affect the economics of an application. Finality and the ability to exit during an outage matter as much as a low advertised fee.
+A payroll operator making small payments can compare two user journeys. One worker receives ten payments, spends them on the rollup and withdraws once. Another needs to withdraw each payment to the base layer. Quote the deposit, ten transfers and the actual number of withdrawals for each, in the same currency and at the same time. Even with identical transfer fees, the second worker may face a very different effective cost and wait for usable funds. I would want both journeys in a payment rail's pilot.
 
 ### Rollups
 

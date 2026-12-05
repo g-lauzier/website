@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_dark_neon_generative_art_ccc919ba-f8c8-4919-8089-97299b7b3c71.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A generative-art license needs to answer a straightforward question: what may someone do with the work? Blockchain can help record an agreement and automate parts of its administration. It cannot supply missing rights or make ambiguous terms clear.
@@ -47,7 +47,7 @@ Record the parties and the exact version of the terms. Decide which information 
 
 For resale royalties, distinguish contractual obligations from technical signaling. [ERC-2981](https://eips.ethereum.org/EIPS/eip-2981) supplies a standard royalty-information interface; it does not compel every sale venue to pay.
 
-Finally, make the human-facing agreement and the transaction flow agree. A buyer should be able to understand the permission before signing and obtain a readable record afterward. The blockchain record is useful only if it corresponds to that agreement.
+Suppose the fabric printer orders a second run of the same pattern. The original file and its hash still match. The licensing service now needs the first run's permitted quantity, any authorized extension and the agreement version the printer accepted. A reusable rights registry would let the printer and the artist reconcile those records independently. Scanning a token in a storefront would show ownership without answering whether a second run was authorized.
 
 ## Conclusion
 

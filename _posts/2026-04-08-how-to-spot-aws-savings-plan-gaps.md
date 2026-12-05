@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How to spot AWS Savings Plan gaps before the bill arrives"
 date: 2026-04-08 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["cloud-cost", "aws", "finops"]
 description: "Review coverage and utilization together, inspect hourly commitments, and distinguish a real Savings Plan gap from usage that should stay On-Demand."
@@ -110,7 +110,7 @@ Consider a hypothetical $10-per-hour commitment and a single workload whose plan
 
 Utilization is 16 ÷ 20 = **80%**. Covered usage has an On-Demand equivalent of $12 + $20 = $32, so coverage is 32 ÷ 44, or approximately **72.7%**. Total cost in this model is the $20 commitment plus $12 On-Demand, or $32.
 
-The account has both unused commitment and uncovered usage because the hours differ. Buying enough commitment for the busy hour would increase the amount left unused in the quiet hour. The right decision depends on how often each pattern occurs and what workload will remain throughout the term.
+Try two decisions against those same hours. A $16 hourly commitment covers the busy hour completely and costs $32 across the pair, the same total as the original plan. Its quiet hour leaves $10 unused. If instead the application can move $8 of On-Demand-equivalent work from the busy hour to the quiet one, usage becomes $20 and $24. At the original $10 hourly commitment both hours use it fully, and just $4 remains at On-Demand rates. The bill becomes $24. That second option depends on a real scheduling choice, such as a batch job with a flexible deadline. An interactive request offers no such freedom.
 
 A useful cost review ends with that decision, supported by the hourly evidence. Read coverage and utilization together, then investigate the work behind the bill.
 

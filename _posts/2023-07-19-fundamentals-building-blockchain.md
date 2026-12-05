@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_blockchain_design_2646b05c-8a51-400f-8a48-d65ace71f92f-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Building a small blockchain is a useful way to learn how records, cryptography, and distributed systems fit together. The first milestone is a program whose behavior you can explain and test. A production network adds a much harder problem: independent participants must agree on valid state while some participants may be faulty or hostile.
@@ -265,7 +265,7 @@ A programmable execution layer lets applications define state transitions beyond
 
 A contract cannot simply fetch arbitrary internet data during consensus execution. External inputs need a defined ingestion mechanism and trust model. Similarly, a contract's permission to move assets must come from the application's authorization rules, not from the fact that the code exists on-chain.
 
-For a learning project, add a small, explicit state machine before attempting a general virtual machine. Specify allowed operations and test that every node derives the same resulting state from the same ordered inputs.
+A small state machine makes agreement visible. Start with balances of 10 and 0 units. Apply a valid transfer of 3 units with no fee. Two independent implementations should produce 7 and 3 under the same rules, and a rejected duplicate should leave those balances intact. Publish the initial state, ordered inputs and expected outputs as a test case. A future change to fees or rounding then needs a versioned rule and a new expected result that other implementers can check.
 
 ## 7. Interfacing: API and GUI
 

@@ -14,7 +14,7 @@ image_alt: "A graphite dependency lattice contains a clean path of blue replacem
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 _Originally published on [Algosize](https://algosize.com/blog/lockfile-vulns-the-95-percent-you-can-fix-in-one-pr/) — service provisioning by [algosize.com](https://algosize.com)._
@@ -105,7 +105,7 @@ If no fix is available, document the exposure and the compensating control, assi
 
 Consider a hypothetical audit with 241 findings. Suppose review shows that compatible upgrades address 228, nine need focused compatibility work, and four require migrations or replacements. These are illustrative numbers, not a customer result or a claim about typical repositories.
 
-The useful output is a plan: one or several coherent compatible-update PRs, nine bounded reviews, and four owned migration decisions. Several findings may share one underlying dependency, so the number of tasks can be much smaller than the count on the dashboard.
+Turn that backlog into two separate measurements. Suppose 40 of the 228 findings resolved by compatible updates point to one transitive package. Updating that package can eliminate all 40 entries in one change. A release manager should record the fixed package and every service that shipped the old lockfile. Repository scans show the source-level fix. Deployment records show when the last affected service received it. The nine focused reviews and four migrations each need their own owner until those changes reach their consumers.
 
 After each change, rescan and retain the evidence. Confirm the dependency paths that disappeared and investigate any unexpected additions. The result is not just a lower count; it is a clearer explanation of what changed and which risks remain.
 

@@ -14,11 +14,11 @@ image_height: 900
 image_alt: "Intersecting smoked-glass waves pass through concentric graphite rings."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/maxresdefault.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
-I entered the February 2011 remix competition for Marco Bailey’s “Bom Bang!” under my artist name **8th Apartment**. Organized by Bedrock Records and Marco Bailey, the competition offered a shared source track for producers to reinterpret.
+**8th Apartment** was the name I used for my entry in the February 2011 “Bom Bang!” remix competition. Bedrock Records and Marco Bailey organized the competition around Bailey’s original recording.
 
-This recording is my submitted remix, preserved here alongside the other music projects in the archive.
+You can hear the entry on the 8th Apartment account. For another production from the same winter, my take on Martinez’s [“Paradigm Shift”](/remix-contest-martinez-paradigm-shift-g-j-lauziers-synth-tech-house-remix/) carries the G.J. Lauzier credit.
 
 [8th Apartment](https://soundcloud.com/8thapartment) · [Marco Bailey – Bom Bang! (8th Apartment Remix)](https://soundcloud.com/8thapartment/marco-bailey-bom-bang-8th-apartment-remix)

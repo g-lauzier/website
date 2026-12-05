@@ -9,7 +9,7 @@ description: "Where additive manufacturing can reduce stock and material waste, 
 permalink: "/reducing-waste-3d-printing/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 3D printing can change when a product is made as much as how it is made. Instead of ordering a large batch and storing the excess, a manufacturer may produce a smaller quantity when demand becomes clear. For the right part, that can reduce obsolete inventory, support repair and make customization practical.
@@ -42,7 +42,7 @@ The production method must fit the service conditions. Geometry, build orientati
 
 A low-volume part may be economical to print even when a high-volume equivalent is better suited to molding or another established process. Printing also introduces capacity constraints. Eliminating stock is of little help if an urgent repair has to wait through a long production queue.
 
-Begin with a bounded pilot. Select a part with a known conventional route, define acceptance criteria, record every build and compare accepted output. Include failed attempts and finishing labor. This gives procurement and engineering a common basis for deciding whether the route should expand.
+Select a part with a known conventional route and count every build against the same acceptance criteria. Suppose ten equipment covers consume 100 grams of material each, including supports, and only eight pass inspection. That trial used 1,000 grams for eight accepted covers, or 125 grams each before any recycling credit. Record the reasons for rejection as well. A design that saves five grams per build but doubles fit failures could move the result in the wrong direction.
 
 ## Support adoption where it solves a problem {#adoption-of-3d-printing-be-incentivized-or-supported-to-maximize-its-potential-for-reducing-waste-and-excess-inventory}
 

@@ -14,11 +14,11 @@ image_height: 900
 image_alt: "Graphite fins shift orientation around a blue ribbon, suggesting a changing musical rhythm."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/163185_301796504948_36113129948_1249550_6452642_n-1.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
-In January 2011, I made a synth tech house remix of Martinez’s “Paradigm Shift” for the contest hosted by Moon Harbour and Juno. I worked with the supplied track parts in Ableton and Logic Pro, developing my own arrangement around the original material.
+Moon Harbour and Juno invited producers to rework Martinez’s “Paradigm Shift” for a February 15 deadline. My January 2011 entry took the supplied parts in a synth tech house direction. I built the arrangement in Ableton and Logic Pro.
 
-The competition invited participants to submit their remixes by February 15. My entry is credited to G.J. Lauzier in the recording below.
+Martinez wrote the original track. The SoundCloud recording below is my submission under the name G.J. Lauzier.
 
 [Guillaume J. Lauzier](https://soundcloud.com/guillaume-j-lauzier) · [Martinez – Paradigm Shift (G.J. Lauzier Remix)](https://soundcloud.com/guillaume-j-lauzier/martinez-paradigm-shift-guillaume-j-lauzier-remix)

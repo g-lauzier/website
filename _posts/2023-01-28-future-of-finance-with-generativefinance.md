@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Exploring the Future of Finance with GenerativeFinance (GEFI.io)"
 date: 2023-01-28 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["fintech"]
 tags: ["ai-algorithms-in-banking", "ai-driven-investment"]
 post_image: "/assets/images/writing/future-of-finance-with-generativefinance.webp"
@@ -46,6 +46,6 @@ My article on [Monte Carlo simulation in traditional and decentralized finance](
 
 ## Join Our Community
 
-GEFI.io began with an invitation to researchers, practitioners, and people learning the field. The kind of contribution I value makes its method inspectable: a clear question, a documented dataset, a reproducible experiment, and an honest account of what did not work.
+GEFI.io began with an invitation to researchers, practitioners and people learning the field. A contribution I'd find valuable is a pair of experiments another person can run. Give a simple model and a proposed generator the same dated inputs, record the cost assumptions, and ask whether either changes a decision on a held-out period. Publish the unsuccessful comparison too. It gives the next researcher a baseline, a reproducible question and a reason to try a different approach.
 
 That is the standard I want to bring to the conversation around [GenerativeFinance](https://gefi.io/).

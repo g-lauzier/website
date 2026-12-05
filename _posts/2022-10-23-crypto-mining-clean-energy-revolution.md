@@ -9,7 +9,7 @@ description: "When flexible mining demand might support renewable energy—and t
 permalink: "/crypto-mining-clean-energy-revolution/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Bitcoin mining can be a flexible buyer of electricity. In the right setting, that flexibility may help a renewable-energy project sell power that would otherwise be curtailed, or reduce demand when the grid is under pressure. Whether it produces an environmental benefit depends on the specific project and the alternative use of that electricity.
@@ -32,7 +32,7 @@ A sector-level energy mix can inform the debate, but it cannot establish that a 
 
 A renewable generator earns revenue from the electricity it can deliver when and where buyers need it. Output, local demand, transmission capacity, and market rules shape that revenue. A flexible buyer can be useful when it responds to those conditions, rather than requiring constant operation regardless of system stress.
 
-For a hypothetical wind project, consider three periods: generation exceeds local demand; generation matches available demand; and generation falls while the wider grid is tight. Mining might help in the first period by purchasing otherwise curtailed output. Its value in the other periods depends on whether it competes with other consumers or shuts down when electricity is more valuable elsewhere.
+Consider an illustrative hour in which a wind farm could supply 8 MWh and the grid connection can take only 5 MWh. A mine consuming 2 MWh on site could use up to 2 MWh of otherwise curtailed generation, leaving 1 MWh curtailed, assuming no storage or competing local buyer. In an hour with 4 MWh of wind and room to export it all, the same mine would be competing for deliverable electricity. A meter and the grid operator's export limit let an investor distinguish those two operating hours.
 
 The question is therefore not simply whether a miner buys renewable power. Ask what generation would have occurred without the mine, what other demand it displaces, and whether it causes additional generation or network investment. A purchase agreement can change project economics, but a clean-energy label alone does not show additional environmental benefit.
 

@@ -9,7 +9,7 @@ description: "How I built VJs TV: a curated audiovisual archive, artist submissi
 permalink: "/vjs-tv-project-an-online-platform-for-global-artists-and-creatives/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 VJs TV launched on December 15, 2012 as a place to discover work by VJs, video artists and designers. The initial collection brought together more than 1,000 videos spanning projection mapping, interactive art, light installations and sound-based work.
@@ -22,9 +22,9 @@ An artist submission form supported additions to the archive. Submitted projects
 
 ## Building the platform
 
-I developed the website with WordPress, PHP, MySQL, JavaScript and Bootstrap. The product challenge was to make an extensive collection approachable: categories and navigation helped visitors choose where to begin, while continuous playback encouraged discovery beyond a single clip.
+I built the site with WordPress, PHP, MySQL, JavaScript and Bootstrap. The same category did two jobs. A viewer researching projection mapping could pick an individual work, while someone exploring the subject could leave that category playing in full screen. Reviewing and classifying one submission could therefore improve both ways of finding work.
 
-The project archive and analytics below document the platform’s presentation and use during that period.
+The archived pages below show how the collection was presented. The linked analytics cover 2015, several years after the December 2012 launch.
 
 [Explore historical VJs TV pages in the Wayback Machine](https://web.archive.org/web/20230000000000*/vjstv.com).
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/transfer-learning.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Transfer learning starts from something a model has already learned and adapts it to a new task. Instead of learning every visual or linguistic feature from scratch, a team can reuse a representation and spend its effort on the part of the problem that is specific to its data.
@@ -31,7 +31,7 @@ There are two common stages. **Feature extraction** keeps the pretrained weights
 
 Choose a source model by input type, data domain, computation cost, and permitted use. Check its preprocessing contract: image size, color channels, and numerical scale are part of the model, not optional details.
 
-A model trained on ordinary photographs may provide useful features for another photographic task. Its suitability for microscopy or technical drawings requires evidence. This mismatch is one reason to compare against a simple baseline and inspect errors rather than assume that a larger pretrained model must win.
+For a collection of design drawings, start with three runs on the same split: a small model trained from scratch, a frozen photographic encoder with a new head, and that encoder with its last block fine-tuned. Keep every drawing of a single object in the same split. If the adapted model improves on familiar objects but fails on objects from a new collection, examine drawing conventions and preprocessing before paying to tune a larger network. Record the best validation result and evaluate the selected configuration once on the reserved test collection.
 
 ## Enhanced Learning Efficiency
 

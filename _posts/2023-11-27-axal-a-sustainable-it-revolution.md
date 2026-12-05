@@ -2,7 +2,7 @@
 layout: posts/post
 title: "AXAL: connecting computing, energy, and agriculture"
 date: 2023-11-27 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["agriculture-integration", "axal", "community-resilience"]
 post_image: "/assets/images/writing/axal-a-sustainable-it-revolution.webp"
@@ -49,7 +49,7 @@ Solar and hydro energy, together with heat reuse, formed part of the original co
 
 I want the project's environmental case to be measurable. Useful indicators would include electricity consumed per unit of computing work, heat actually delivered to a useful load, system availability, and the resources required to maintain the installation.
 
-Those measurements should be compared with a clear baseline. Counting all server heat as a benefit would overstate the result if much of it cannot be used. The relevant benefit is the useful service delivered and what it replaces.
+Consider a hypothetical hour in which the servers release 100 kWh of heat. Suppose 70 kWh reach the greenhouse and it needs just 40 kWh at the delivered temperature. At most 40 kWh serve that hour’s heating demand, assuming no thermal storage. To estimate a saving, compare that useful heat with what the greenhouse would otherwise have used and account for the electricity needed to move it. An annual heat-production total would hide the summer hours when there is no buyer for the heat.
 
 ## Join Us in Our Sustainable Journey
 

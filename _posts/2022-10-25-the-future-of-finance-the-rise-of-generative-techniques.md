@@ -14,7 +14,7 @@ image_height: 900
 image_alt: "Smoked-glass curves fan outward around a blue path, suggesting alternative financial futures."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2022/12/1-s2.0-S0378437119307277-gr2.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A financial model becomes useful when it improves a decision under uncertainty. Generating more scenarios, forecasts, or investment ideas is only the beginning; the harder task is establishing which outputs deserve to influence capital allocation.
@@ -37,7 +37,7 @@ Three applications make the idea practical.
 
 ## Advantages of generative finance
 
-The main advantage is the ability to explore assumptions systematically. Instead of discussing one forecast, a team can compare how a decision behaves across multiple plausible environments.
+Suppose a manufacturer buys inputs in dollars and invoices its customers in euros. A scenario engine could vary both the exchange rate and the number of days customers take to pay. The treasurer could keep the firm's actual payment schedule fixed and compare its lowest cash balance under each path. If a simple combination of a weaker euro and a thirty-day delay already changes the credit-line decision, that is the baseline a more elaborate model has to improve on.
 
 Automation can also reduce repetitive work: preparing scenario inputs, classifying documents, or checking whether a proposed portfolio breaches a limit. That gives analysts more time to investigate exceptions and challenge the model.
 

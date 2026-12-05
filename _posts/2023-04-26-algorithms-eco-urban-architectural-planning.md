@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_generative_urban_design_c04b2b0c-699a-4ec0-9cf5-4ac1a1bc7b9d-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A design can resemble a leaf, a branching river or a cellular pattern without performing well environmentally. The opportunity in generative planning is to explore alternatives systematically, then test them against the conditions of a real site.
@@ -29,7 +29,7 @@ These are models. Their value depends on what the rules capture and what they le
 
 ## Generative Art Algorithms in Urban and Architectural Planning
 
-Consider a hypothetical courtyard design. A generator could vary building height, opening size and tree placement while preserving a required path through the site. Each alternative could then be assessed for daylight, summer shade and usable area. The comparison would reveal tradeoffs rather than producing a single objectively perfect form.
+Take a courtyard with a required accessible route between two entrances. Treat continuity of that route as a condition every candidate must satisfy. Then vary building height, opening size and tree placement, and compare summer shade on the path, winter daylight and usable gathering area. A drawing with excellent average shade can still leave the only bench exposed at lunchtime. Displaying the shade at the bench makes that choice visible to the people who will sit there.
 
 For light-related questions, tools such as [Radiance](https://www.radiance-online.org/) provide a simulation framework. The artwork or geometric generator proposes options; the analysis examines a defined aspect of their performance. Climate data, material assumptions and the model’s limits still need to be documented.
 

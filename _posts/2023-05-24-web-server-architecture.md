@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Web Server Architecture Techniques for High Volume Traffic"
 date: 2023-05-24 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["auto-scaling", "caching", "cdn"]
 post_image: "/assets/images/writing/web-server-architecture.webp"
@@ -86,6 +86,6 @@ Retries deserve particular attention. Retrying every failed request immediately 
 
 ## Validate the architecture under realistic load
 
-Test representative reads, writes, cache misses, and slow dependencies. Track throughput, latency percentiles, errors, queue depth, and resource saturation together. A test that reports only successful requests per second can miss a growing backlog.
+Give each route a traffic budget expressed in units the downstream system understands. Suppose 100 requests arrive per second and each holds one database connection for 100 milliseconds on average. In steady state that is about ten occupied connections. If a slow dependency extends the holding time to 500 milliseconds, the same arrivals need about fifty. With a pool of twenty, requests will queue or be rejected. Record that waiting time separately from query duration so the team can tell whether adding application workers would help.
 
 Run long enough to expose memory growth and periodic work. Then remove a worker or slow a dependency and observe whether the system degrades in the way intended. The useful result is a capacity boundary and a recovery plan, not a promise that the architecture can absorb unlimited traffic.

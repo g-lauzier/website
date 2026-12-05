@@ -2,7 +2,7 @@
 layout: posts/post
 title: "How DeFi changes traditional financial markets"
 date: 2024-07-04 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["fintech"]
 tags: ["market", "tokenomic"]
 post_image: "/assets/images/analysis-defi-impact.webp"
@@ -42,7 +42,7 @@ Whether the result is cheaper depends on the workload. Include trading fees, net
 
 Trading still has costs. [Uniswap's fee documentation](https://developers.uniswap.org/docs/get-started/concepts/fees) distinguishes liquidity-provider fees and protocol fees across versions. The user may also pay network fees and receive a different execution price as trade size moves the pool. An interface can introduce additional terms that should be checked separately.
 
-The comparison with a conventional exchange should therefore use the final amount received for the same trade size, including all costs. On-chain inclusion and finality also have their own timing assumptions; “instant settlement” conceals those details. The strongest advantage may be transparent execution and programmability for a particular workflow, rather than a universal reduction in price or delay.
+Compare two venues using an amount the customer can actually spend. If a firm needs to pay a euro invoice from a token balance, record the executable quote at the required size, the network and conversion fees, the recipient's credited euros and the elapsed time until those euros can be used. Repeat at a busy time. This captures where a shared settlement rail saves reconciliation and where a banking or redemption step still sets the cost and timetable. The same method underlies my [note on payment finality](/payment-finality-and-reconciliation/).
 
 ### Lending and borrowing: the Aave example
 

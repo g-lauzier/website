@@ -16,15 +16,13 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Noctune on Vimeo"
 image_source: "https://vimeo.com/48711461"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/flyer_front_17907-scaled.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
-I filmed, edited and color-corrected this report of the fourth “1er Août People in the City.” The 2012 event took place on July 31 on Lausanne’s Esplanade du Flon, ahead of Swiss National Day.
+Despite the name “1er Août,” the fourth People in the City took place on July 31, the eve of Swiss National Day. I filmed, edited and color-corrected the 2012 Noctune report on Lausanne’s Esplanade du Flon.
 
-The setting combined open-air electronic music with a pool, food stalls, bars and lounge areas. Circus-themed performers, including jugglers and fortune tellers, added another layer to the event’s visual character.
+The pool, food stalls, bars and lounge areas gave the audience places to gather away from the stage. Jugglers and fortune tellers joined the event’s circus theme. Those details locate this particular night more precisely than a sequence of performers alone.
 
 The program included Guy Gerber, Soul Clap with Wolf + Lamb, Miguel Campbell, Benoit & Sergio live, and Eric Borgo. The film follows the event through its performers and audience, preserving the setting as well as the stage activity.
-
-This report forms part of Noctune’s coverage of Lausanne’s music and nightlife scene in 2012.
 
 [1er Ao&ucirc;t People In The City 2012](https://vimeo.com/48711461) from [Noctune](https://vimeo.com/noctune) on [Vimeo](https://vimeo.com).

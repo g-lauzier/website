@@ -9,7 +9,7 @@ description: "Two defined-payoff options structures compared through worked ETH 
 permalink: "/iron-condor-butterfly-spread/"
 image_width: 1456
 image_height: 816
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 An iron condor and a butterfly can both express a view that an asset will finish near a price range or target. Their payoff shapes are different: a credit iron condor has a wider region of maximum profit, while a standard long butterfly reaches its maximum at one middle strike.
@@ -106,7 +106,7 @@ Read the exact specification for all legs and verify the settlement price source
 
 Begin with the table of outcomes, then check whether a protocol can express that table. Confirm multipliers, expirations, settlement currency, and exercise rules. Next, verify that the required options have usable quotes at the intended size and that the combined order does not leave an unhedged short position during execution.
 
-Start with the contract specification and current deployment documentation. Confirm that the venue supports every strike and expiry needed, and that each leg uses compatible collateral and settlement terms.
+A useful settlement-engine test sits one dollar either side of a strike. For the BTC butterfly above, a settlement at $59,999 gives $1,999 of intrinsic value and $1,399 of profit after the debit. At $60,001 the low call contributes $2,001, the two short middle calls together cost $2 and the high call expires worthless. Profit is again $1,399. A calculator that shows a different result on either side may have applied the wrong quantity, multiplier or settlement price.
 
 ## Conclusion
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_decentralized_technology_e76d26a0-f98e-468a-880d-f3ace508692e-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Web3 is a proposal about how online services could distribute control. Its central idea is that users should be able to hold assets, carry identity or reputation between services, and participate in shared systems without depending entirely on one platform operator.
@@ -115,7 +115,7 @@ Review permissions, test recovery, monitor changes, and make failure modes under
 
 Participation can require compatible devices, reliable connectivity, transaction fees, and technical confidence. Self-custody also moves responsibility for recovery onto the user unless the system provides another mechanism.
 
-Inclusion should be tested with the intended users: can they understand a transaction, recover access, and complete the task at an acceptable cost? Those outcomes matter more than nominal permission to join.
+For a portability trial, ask a participant to start in one wallet or client, then complete the same task in a second one. Record which assets and permissions carry over, which history the second client can recover, how much the transfer costs and where the participant needs help. If both clients silently depend on the same private index, losing it may disable both. Finding that dependency is more informative than counting how many wallet logos fit on the welcome screen.
 
 ## Challenges Ahead: Scalability, Energy, Regulations, and Adoption
 

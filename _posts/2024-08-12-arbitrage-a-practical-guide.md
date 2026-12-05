@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Arbitrage - A Practical Guide"
 date: 2024-08-12 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["fintech"]
 tags: ["strategy", "tokenomic"]
 post_image: "/assets/images/arbitrage-a-practical-guide.webp"
@@ -88,7 +88,7 @@ A useful evaluation sequence is:
 4. Estimate inclusion costs and compare the result with a defined minimum net return.
 5. Reject a stale or changed opportunity rather than relaxing the checks to force execution.
 
-Retain the quote, simulation state, and final receipt. This makes it possible to explain why a candidate succeeded, failed, or was not submitted.
+Save the expected output at each leg alongside the block used for the quote. After execution, reconcile the actual input, output, fees and gas in one accounting asset. If a trade missed the estimate by 12 units, the log should show how many came from the first pool, the second pool and transaction costs. That attribution gives a quoting-engine developer a specific assumption to correct and a record against which to test the revision.
 
 ## Challenges in DEX Arbitrage
 

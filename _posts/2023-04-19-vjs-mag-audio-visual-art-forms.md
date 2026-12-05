@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/vjsmag-project.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 I started [VJs Mag](https://vjsmag.com) in 2013 to give audiovisual work an editorial home: somewhere to discuss the people, techniques and ideas behind performances and installations. The publication paused in 2017 and returned in 2022. This note sets out the direction I was developing for it in 2023.
@@ -29,7 +29,7 @@ I wanted the publication to make that exchange easier. Readers should be able to
 
 The editorial direction brought together artist profiles, project coverage and discussion of tools. Planned interviews would give practitioners room to explain their decisions, including the constraints and experiments that rarely appear in a finished showreel.
 
-Technology coverage needed a similar level of specificity. A useful review would explain the setting in which a tool was tested, what it enabled and where it introduced friction. A list of features or a statement that something is innovative does little to help an artist decide whether it fits their practice.
+A review of a live visual tool could follow a single cue from rehearsal to the projector. Which gesture triggered it, where did the image appear, and what did the operator have to redo at the next venue? Those details would let a reader distinguish a useful performance technique from work the crew had to absorb backstage. The same reporting can credit the person who programmed the cue alongside the artist who performed it.
 
 Emerging artists also belonged in that conversation. Showing their work alongside its process could offer readers a more varied view of how an audiovisual practice develops.
 

@@ -14,7 +14,7 @@ image_height: 900
 image_alt: "A blue bridge connects three different sculptural networks of cubes, loops and lattice."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/crypto-interoperability.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A blockchain can verify its own rules without automatically knowing what happened on another network. Interoperability is the set of mechanisms that lets one system act on information from another: a payment, a locked asset, a governance decision, or a message.
@@ -119,7 +119,7 @@ Batching can spread verification costs across several messages. Efficient proof 
 
 Caching helps an interface display known state, but cached data is not a substitute for the proof required to release assets. Similarly, parallel execution is useful only when operations can safely proceed independently. Two messages that compete for the same balance may still need coordinated processing.
 
-Load tests should include slow or unavailable counterparties, not only normal operation. A backlog that eventually clears under ideal conditions may become a serious problem when timeouts, refunds, or liquidity shortages occur together.
+Suppose a relayer goes offline for ten minutes while 20 eligible messages arrive per minute. It returns to a backlog of 200. At 25 deliveries per minute with new arrivals continuing at 20, the link needs another 40 minutes to catch up. That simplified calculation assumes no timeouts, no batching changes and sufficient destination capacity. A bridge operator should show what happens to messages that expire during those 40 minutes and how customers can trace a refund.
 
 ## How can we ensure compatibility among different blockchain networks?
 

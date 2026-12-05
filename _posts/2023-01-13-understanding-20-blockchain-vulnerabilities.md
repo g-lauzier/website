@@ -14,7 +14,7 @@ image_height: 900
 image_alt: "A blue inspection light reveals hairline gaps in a ring of connected graphite blocks."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/generatedart_blockchain_attack_3ae5c706-8a16-4238-808a-32eef2f3db8b.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A blockchain can preserve an agreed transaction history while the application built around it still fails. A stolen signing key, a manipulated price feed, and a consensus attack are different failures. They expose different assets and require different defenses.
@@ -33,7 +33,7 @@ Start by naming the chain, application, participants, and assets under review. A
 | Custody and identity | Who can sign, approve, recover, or change a key? |
 | Governance and operations | Who can upgrade the system, change its rules, or respond to an incident? |
 
-The examples below explain mechanisms and defensive reasoning. They should not be read as claims that a named network has an unpatched vulnerability today.
+Suppose a wallet displays a transfer as complete and a recipient’s accounting system still shows it as pending. An incident reviewer needs the signed transaction identifier, the ledger state each system observed, and each application’s confirmation rule. That evidence can distinguish a stale display from a disagreement over settlement. Naming the asset and the boundary first helps a team decide whether to ask the wallet operator, the infrastructure provider, or the recipient’s bookkeeper to investigate.
 
 ## 51% attacks
 

@@ -14,7 +14,7 @@ image_height: 900
 image_alt: "Charcoal filaments from a sweeping sculptural stroke unfold into a blue geometric lattice."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/flat-abstract-glitched-generative-art.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Generative art begins with a process capable of producing outcomes. The artist may define rules, choose inputs, build a system, select results or shape the conditions in which the work unfolds. The creative decisions remain human decisions even when the artist does not place every mark or specify every sound.
@@ -50,9 +50,9 @@ A useful theme has consequences for the work. Calling a system “decentralized,
 
 The rules determine the kinds of outcome the work can produce. They can carry meaning even when they are not visible on screen. A rule that prevents overlap creates a different relationship between forms than one that lets them merge or erase one another.
 
-Imagine a hypothetical drawing system in which each line can move only into space left by earlier lines. The final image records a history of constraint. Showing several runs, or displaying the drawing as it develops, would reveal something that a single finished image might conceal.
+Imagine a drawing in which each line can enter only the white space left by earlier lines. The earliest marks get long, clear paths and later ones must work around them. Run the same starting positions again in reverse order and compare the two prints. If a line that dominated the first drawing is squeezed into a corner in the second, the work has given order itself a visible consequence.
 
-The algorithm can therefore be part of the work’s content. Documentation, a readable demonstration or a performance can make it accessible without requiring every viewer to read the source code.
+Exhibiting those two prints beside the rule would give a viewer evidence for that reading. The program could also be performed live, with visitors deciding which line goes first. In both versions the artistic decision survives the change of medium.
 
 ## Design the role of randomness {#how-unpredictability-and-randomness-of-the-generative-artwork-affect-its-meaning}
 

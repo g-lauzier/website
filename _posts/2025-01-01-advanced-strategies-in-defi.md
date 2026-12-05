@@ -9,7 +9,7 @@ description: "Spreads, straddles, strangles, condors, and butterflies explained 
 permalink: "/advanced-strategies-in-defi/"
 image_width: 1456
 image_height: 816
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 An options strategy expresses a view about price, time, and volatility. Combining several options lets a trader shape that exposure more precisely, but also makes execution and settlement more demanding. Putting the contracts on a blockchain changes the infrastructure; it does not change the need to understand the payoff.
@@ -38,7 +38,7 @@ The following structures separate directional views from views about the size of
 
 **Bear put spread.** Buy a higher-strike put and sell a lower-strike put. Suppose a $3,000 ETH put costs $150 and a $2,500 put sells for $70. The net debit is $80. Maximum loss is $80; maximum profit is $420; break-even is $2,920. At $2,400, the spread's $500 intrinsic value less its $80 cost produces $420.
 
-**Calendar spread.** Buy and sell options with the same strike but different expirations. For example, sell a one-month $2,500 ETH call and buy a three-month call at that strike. At the near option's expiry, the later option still has time value. Its price depends on the remaining maturity and implied volatility, so there is no single expiry-payoff calculation like the vertical spreads above. Margin, early exercise, and the ability to close both legs deserve particular attention.
+**Calendar spread.** Sell a one-month $2,500 ETH call and buy a three-month call at the same strike. Suppose the spread costs $40 at entry. At the first expiry ETH settles at $2,550, so the short call costs $50 to settle. If the remaining call can then be sold for $130, the position earns $40 before costs ($130 received less $50 settlement and the original $40 debit). If its executable bid is only $80, the same underlying settlement produces a $10 loss. A pricing engine needs a quote or valuation for the unexpired leg as well as the first settlement price.
 
 Spreads reduce some exposures by adding others. Selling a higher call lowers the cost of a bullish position, but also gives up gains above that strike. The appropriate comparison is the complete position, including execution costs.
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_generative_art_philanthropy.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A generative artwork can do two useful things for a charitable cause: raise money and help people understand the work being funded. Neither happens automatically. The artistic idea, the fundraising arrangement and the account of where the money goes need to reinforce one another.
@@ -27,7 +27,7 @@ An auction can suit a single work or a small edition. A print series can offer a
 
 For each model, state what the buyer is funding. “Proceeds go to charity” is ambiguous: it could mean the sale price, revenue after platform fees, or profit after production costs. Name the beneficiary, define the amount or percentage, identify which costs are deducted, and say when the transfer will happen. A fixed donation per sale can be easier to understand than an undefined share of profits.
 
-The artist’s compensation also deserves clarity. A project can pay the people making it and still support a cause. Hiding those costs behind the language of generosity makes the arrangement harder to evaluate.
+A hypothetical edition makes the distinction visible. If 80 prints sell for €50 each, sales total €4,000. A promise of €10 per print commits €800 to the beneficiary. A promise of half the profit after €2,800 of agreed costs commits €600. Publish the formula a buyer saw at checkout, the number of qualifying sales and the amount received by the beneficiary. Artist and production fees can then be understood on their own terms.
 
 ## Let data inform the work
 

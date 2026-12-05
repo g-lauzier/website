@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Harnessing the Power of Grafana for Render Farm Monitoring"
 date: 2023-04-24 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["3d-rendering"]
 post_image: "/assets/images/writing/grafana-render-farm-monitoring.webp"
@@ -42,7 +42,7 @@ A useful overview should help an operator answer four questions quickly:
 | Are jobs repeatedly failing? | Failure and retry rates, error categories | Missing assets, invalid settings, unhealthy workers |
 | Is available hardware doing useful work? | Active workers, GPU/CPU utilization, I/O wait | Scheduling, data transfers, resource requests |
 
-Keep a view of the longest waits as well as averages. A reasonable average can conceal a few jobs stuck indefinitely. Compare like with like: a simple preview and a final frame with heavy effects should not share a performance baseline.
+Suppose a producer needs 240 more final frames in two hours. The farm must deliver two distinct, approved frames per minute on average. If it reports three completed attempts per minute but only one new approved frame, the delivery estimate is four hours at that rate. Count retries separately, and put the oldest waiting final frame beside that estimate. A fast preview queue can otherwise make a late delivery look healthy.
 
 ## Connect jobs to the machines running them
 

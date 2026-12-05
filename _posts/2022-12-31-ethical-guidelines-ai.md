@@ -9,7 +9,7 @@ description: "A practical approach to AI ethics: define the purpose, examine dat
 permalink: "/ethical-guidelines-ai/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 AI ethics becomes useful when it changes a decision: which problem to automate, which data to collect, which errors are acceptable, and who can stop a system that is causing harm. Principles such as fairness, privacy, and accountability need to be translated into choices a team can explain and review.
@@ -28,7 +28,7 @@ A clear boundary is testable. “Help reviewers find relevant documents” gives
 
 Document the origin of training and evaluation data, the rights to use it, and the people or circumstances it may underrepresent. Collect only what the task needs, restrict access, and decide how long the data should be retained.
 
-Evaluate more than an overall accuracy score. Examine false positives and false negatives, performance across relevant groups, and cases outside the expected input distribution. A model can perform well on average while repeatedly failing a smaller group. Equally, a fairness metric needs a reason for being chosen; different metrics can reflect different goals.
+For a document retrieval tool, put yourself in the reviewer’s seat. Out of 100 relevant documents, a system returns 80. Recall is 80% whether the reviewer gets those 80 documents in a pile of 100 or a pile of 400, yet the second pile takes much longer to check. Look at precision as well as recall, then inspect the omitted cases. If the same document format disappears repeatedly, a format-specific test and a route for manual retrieval give reviewers a way to correct the problem. Repeat this comparison for groups whose errors carry different consequences.
 
 ## Make responsibility explicit
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_pikachu_saving_the_planet_6b5ee2d4-f95d-4cb6-9c77-094292beb042.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 The GO Raiding project began with a concern about who could continue participating in Pokémon GO after the April 2023 remote-raid changes. The responses strengthened my view that access deserves a more explicit place in game policy, alongside engagement and revenue.
@@ -31,7 +31,7 @@ My recommendation is to examine those situations directly. Invite affected playe
 
 The original concern was that some players would drive between raids when remote options became less useful. That is a plausible behavior to investigate, not a measured carbon outcome of this survey.
 
-A stronger study would record travel mode, distance, occupancy and whether the trip was made specifically for the game. It would also compare periods and account for players who walked more, combined trips or stopped raiding. Concern about sustainability and evidence of changed emissions are different findings.
+For a follow-up travel diary, ask what journey a raid *added*. A ten-kilometer drive made solely to reach a gym and a one-kilometer detour on a ten-kilometer commute count as one raid each, yet add different distances. Record mode, occupancy, dedicated trips and detours, including days someone walked or skipped the raid. Comparing those records across periods would give the environmental claim an observable basis.
 
 ## Conclusion
 

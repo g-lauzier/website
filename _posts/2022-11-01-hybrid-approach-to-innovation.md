@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Hybrid Approach to Innovation"
 date: 2022-11-01 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["collaboration"]
 post_image: "/assets/images/hybrid-approach-to-innovation.webp"
@@ -66,7 +66,7 @@ Consider the expense example as a hypothetical sequence:
 | Is there a viable business? | Test a clear paid offer | Conversion, continued use, and delivery cost |
 | Can software deliver it reliably? | Build one complete workflow | Successful use, failure modes, and support needs |
 
-The team should be able to explain what it learned between rows. A favorable interview is not permission to skip the commercial test, and an early sale is not evidence that the software can scale.
+Suppose the pilot halves the time employees spend submitting expenses, but a bookkeeper still retypes every approved claim. Employees have a reason to use the interface. The company paying for it may care more about that last handoff. Try sending an approved claim into a second accounting system and watch what the bookkeeper still has to fix. That experiment tells the team whether to invest its next sprint in the form or in the integration.
 
 ## How is agile used in execution and solution phase?
 

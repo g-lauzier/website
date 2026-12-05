@@ -14,14 +14,14 @@ image_height: 900
 image_alt: "A chain of blue cubes passes through a smoked-glass rectangle, suggesting blockchain transactions on a mobile device."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/blockchainiosapp.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 I built BlockchainiOSApp as a small educational prototype: a way to make the structure of a transaction and a chain of blocks visible on an iPhone. The focus was learning through interaction, rather than moving real money.
 
 ## From a form to a block
 
-The user enters a sender, a recipient, an amount, and a transaction type. The demonstration applies no fee to a domestic transaction and a 0.2% fee to an international one. These are rules of this prototype, not rules of blockchain networks generally.
+Try entering the same sender, recipient and amount twice, once as a domestic transfer and once as an international one. On 100 units, the prototype's 0.2% international fee comes to 0.20 units. Its domestic fee is zero. Comparing the records shows who set the fee. The developer selected the schedule. Hashing a record preserves evidence of its contents without deciding which fee a network should charge.
 
 Validating the form produces a JSON record containing the transaction details, its hash, and the nonce used by the demonstration. The **See all transactions** view shows the locally created blocks, beginning with the genesis block. That makes it easier to connect the fields on the screen with the records underneath them.
 

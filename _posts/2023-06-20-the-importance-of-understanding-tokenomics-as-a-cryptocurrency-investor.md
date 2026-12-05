@@ -2,7 +2,7 @@
 layout: posts/post
 title: "The Importance of Understanding Tokenomics as a Cryptocurrency Investor"
 date: 2023-06-20 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["fintech"]
 tags: ["blockchain"]
 post_image: "/assets/images/writing/the-importance-of-understanding-tokenomics-as-a-cryptocurrency-investor.webp"
@@ -47,7 +47,7 @@ Protocol adoption and token-holder value are separate claims. A service can grow
 
 Rewards may come from transaction fees, new issuance, a treasury subsidy, or some combination. Those sources have different implications. A reward paid in a token whose supply is expanding can increase the number of units held while leaving purchasing power lower.
 
-Check what behavior the incentive attracts. Liquidity rented through generous rewards may leave when those rewards end. A sustainable design needs a reason for useful participation after subsidies fall.
+Suppose 1,000 tokens are issued as rewards in a month and service users pay another 100 tokens in fees. Even if the protocol distributes both in full, recipients got 1,100 tokens while only 100 came from customers using the service. To judge whether that activity pays for its infrastructure, track fees and incentives separately over several periods, then follow the customers who keep using it after rewards fall.
 
 ### Control, security, and liquidity
 

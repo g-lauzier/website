@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/generatedart_super_computer_image_processor_-ar_32_-v_4_777b2e40-5906-4a23-868b-6976fb0cc7ee-3.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Neural style transfer creates an image that balances two references: the structure of a content image and visual statistics drawn from a style image. A photograph can retain a recognizable composition while taking on a different texture or palette.
@@ -151,7 +151,7 @@ Video adds a temporal problem. Applying a still-image method independently to ea
 
 Evaluate a sequence with movement, occlusion, and changes in lighting. Inspect transitions as well as individual frames. Decide whether the work needs temporal consistency, whether stylization can be precomputed, or whether visible variation is an intentional part of the piece.
 
-Measure capture, resizing, inference, display, and encoding together. A model’s forward pass may be fast while the surrounding pipeline misses the required frame rate. A fallback visual or pre-rendered segment can be part of the installation design when live processing cannot keep up.
+For a live piece projected at 30 frames per second, one frame has about 33.3 milliseconds of display time. In a hypothetical serial pipeline, capture and resizing take 8 ms, the model takes 20 ms, and compositing and display handoff take 9 ms. The total is 37 ms. The model fits the nominal budget in isolation while the complete pipeline misses it. Overlapping stages can improve throughput, although a queue may still add visible delay. Measure capture-to-screen latency as well as dropped frames during a full-length rehearsal, and keep a fallback visual ready.
 
 ## Trends and Innovations in Neural Style Transfer (NST)
 

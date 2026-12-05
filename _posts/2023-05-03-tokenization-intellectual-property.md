@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_Tokenisation_d57532fa-8dca-4258-ac6a-14876f10ddcc-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Intellectual property can generate value through licensing, sale, or use in a business. Tokenization offers another way to represent and administer an interest in that value. The critical question is what the token holder actually receives.
@@ -27,7 +27,7 @@ Tokenization creates a digital representation of an interest; it does not automa
 
 The same design discipline applies more broadly. A patent license, a trademark license, and access to confidential know-how each involve different permissions and obligations. Publishing a trade secret on a public ledger could undermine the very confidentiality on which its value depends.
 
-Consider a hypothetical licensing project. The rights holder agrees to distribute a defined share of receipts from one portfolio of works. Tokens could help track participants' interests and payments. The agreement would still need to identify the works, define qualifying receipts, allocate expenses, and explain how reporting can be checked. An on-chain transfer alone cannot answer those questions.
+Consider an agreement that allocates 10% of qualifying net licensing receipts to token holders. In one quarter a licensee pays €12,000, of which the agreement permits €2,000 in deductions. The distribution pool is €1,000. Someone entitled to 5% of that pool receives €50. They hold a claim on that cash flow under the assumed agreement. To check the payment, they need the licensee statement, supporting deductions and the ownership record at the agreed cut-off.
 
 ### Benefits of IP Tokenization
 

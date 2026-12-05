@@ -14,7 +14,7 @@ image_alt: "Blue optical connections pass through individual apertures in layere
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 _Originally published on [Axal VC](https://axal.vc/articles/cybersecurity-and-zero-trust-systems)._
@@ -45,7 +45,7 @@ Consider an illustrative finance workflow. An employee may need to read invoices
 
 A more precise design separates the actions, records approvals, and limits privileged access in scope and duration. It also creates a way to remove access promptly when responsibilities change. Network segmentation can reinforce these boundaries, but the application’s permissions still need to express the intended policy.
 
-Automation helps apply and inspect those policies consistently. Risk scoring may support a decision, but its output needs an owner and a defined response. A score nobody knows how to act on adds noise rather than protection.
+Move the same invoice through a web screen and a scheduled export. When an accountant’s access to one subsidiary ends, both routes should stop disclosing its invoices within the organization’s stated time limit. Time the interval from the role change to enforcement by each route. An export worker can still hold an old permission after the web screen starts refusing access. The two services need a common meaning for the decision and an owner for each enforcement point. I explore the mechanics in [Authorization as a protocol](/authorization-as-a-protocol/).
 
 ## Implementation challenges
 

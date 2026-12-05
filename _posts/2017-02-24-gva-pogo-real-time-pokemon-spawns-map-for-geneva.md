@@ -9,7 +9,7 @@ description: "GVA PoGo was a multilingual Pokémon GO map for Geneva, combining 
 permalink: "/gva-pogo-real-time-pokemon-spawns-map-for-geneva/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 I launched GVA PoGo in 2017 as a live map for Pokémon GO players in Geneva. It brought together Pokémon sightings, PokéStops, nests and gyms, with filters to help players find the information relevant to them. The project’s feature set also included raid information, lure details and notifications through Twitter and Discord.
@@ -18,7 +18,7 @@ I launched GVA PoGo in 2017 as a live map for Pokémon GO players in Geneva. It 
 
 The application used Python and JavaScript with a MySQL database. Independent worker threads collected and processed location information across the Geneva area, while the interface made those records available on a multilingual map.
 
-The map depended on the coverage and freshness of its observations. Filters and notifications helped users navigate the information that was available.
+A sighting and a gym have different useful lives on a map. A late notification about a sighting can send someone to the right place after the Pokémon has gone. A gap in coverage can also look like an empty neighborhood. Those ambiguities are why the collection workers behind the map mattered as much as the filters visible to players.
 
 The feature set developed over the life of the project. The archived images below record different views of the application.
 

@@ -9,7 +9,7 @@ description: "Data-driven art can make patterns tangible and open new questions.
 permalink: "/data-art-scientific-discovery-innovation/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A dataset can be correct and still be difficult to grasp. Its scale may be unfamiliar, its relationships hidden in rows, or its consequences remote from everyday experience. Data-driven art offers ways to make those relationships perceptible through image, movement, sound and interaction.
@@ -80,9 +80,9 @@ A useful way to read a work is to locate those decisions. Where did the input co
 
 Data can provide a constraint that makes a creative problem more interesting. Instead of choosing every mark individually, an artist can establish a mapping and explore what follows from it. The challenge becomes deciding which relationships deserve to be visible.
 
-Consider a hypothetical piece based on a river’s daily water level. Height could control a line’s vertical position, while color represents the season. Adding a dramatic color shift whenever the level rises would be an artistic choice; the viewer should know whether it marks a physical threshold or a visual preference.
+Consider a piece that draws one vertical line for each daily river reading. Line height tracks the measured water level and color identifies the season. Now imagine the sensor goes offline for a week. Drawing seven zero-height lines tells a story about a river drying up. Leaving a dated gap tells a story about the instrument. An artist could make either absence visible, but only the second rendering describes the available measurements.
 
-The same dataset could support a print, a sculpture or a sound piece. Each medium makes some relationships easier to perceive and others harder. Creative freedom remains, but the account of the work should make its transformations understandable.
+A river-level print, sculpture and sound piece could share the same dated observations and the same rule for missing readings. The expressive choices then belong to each medium. A pause in a soundscape, for example, may need a cue in the program notes for listeners to recognize it as a missing observation.
 
 ## Privacy and surveillance in the digital age
 

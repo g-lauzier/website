@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/169.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Pokémon GO’s April 2023 remote-raid changes raised a product-design question: how can a game encourage people to meet outdoors while remaining accessible to players who cannot reliably do so?
@@ -37,7 +37,7 @@ The environmental concern therefore needs measurement: travel mode, distance, tr
 
 Remote participation can connect players across distance and accommodate constraints that a location-based game cannot remove. Reducing it may affect players unevenly even when the formal rule is the same for everyone.
 
-A stronger policy review would examine participation by relevant player groups, alongside aggregate raid activity. It could test ways to reward local play while maintaining workable remote access, and ask players with accessibility needs to evaluate those options.
+A policy review should count who can still join a raid at all. In a hypothetical town, the same group of regulars could complete more local raids while players who relied on remote invitations disappear from the count. The total could rise even as access narrows. Pair raid totals with the share of previously active players who can still participate, and ask those who dropped out what changed.
 
 ## Conclusion
 

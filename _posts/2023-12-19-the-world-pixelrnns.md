@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/generatedart_Pixel_Recurrent_Neural_Networks_874142f3-17f1-4ba4-af7c-cc7e099163d1.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 PixelRNN asks an image model to do a sequence of local tasks: predict the next pixel value from the values that came before it. Repeating that process produces a complete image. The idea is simple to state, but it creates a demanding trade-off between a tractable probability model and slow sequential generation.
@@ -126,7 +126,7 @@ The start token supplies context for the first pixel. Each subsequent input is t
 
 The [TensorFlow LSTM documentation](https://www.tensorflow.org/api_docs/python/tf/keras/layers/LSTM) specifies a three-dimensional recurrent input: batch, sequence, features. Here the embedding produces that shape. Passing a raw four-dimensional image directly to a standard LSTM was the shape error in the original example.
 
-The sampling loop recomputes the whole prefix at each step for clarity. A more efficient implementation would reuse recurrent state. This model should be treated as a way to inspect causality, inputs, and outputs before implementing a spatial architecture.
+The 8 × 8 example requires 64 sampling decisions. Generating a 16 × 16 grayscale image in the same ordering would require 256. The simple loop also processes the growing prefix at every step. To evaluate a faster implementation, give a state-reusing version the same fixed prefix and compare its next-value probabilities with the original. After they agree within an appropriate numerical tolerance, time complete image generation at both resolutions. That separates a speed gain from an accidental change to the model.
 
 ## How can Pixel Recurrent Neural Networks (PixelRNNs) be used for Generative art?
 

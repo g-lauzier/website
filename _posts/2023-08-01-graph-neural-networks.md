@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/12/01825e05-3190-4e71-bd11-c31cff37a834_grid_0.webp"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 Some prediction problems depend on relationships as much as on the properties of individual objects. A molecule has atoms and bonds. A transport network has stops and connections. A graph neural network (GNN) provides a way to learn from both the objects and their links.
@@ -49,7 +49,7 @@ Molecules, recommendation systems, transport networks, and physical meshes all o
 
 Evaluation is especially important when related examples share a graph. If information from the future or from held-out labels enters the features or connections, apparent performance may reflect leakage. Choose splits that match the deployment question: unseen nodes, a later time period, or entirely new graphs.
 
-Compare with a model that uses node features alone. If it performs just as well, the added graph machinery may not justify its cost. This comparison also helps identify whether the graph contributes information or merely complexity.
+Suppose a transport operator predicts a delayed departure at 08:00. A timetable edge between two stops is already available. An edge derived from the vehicle’s actual 08:12 transfer belongs to the future. Freeze the graph at the prediction time and compare a GNN with a baseline using only the departure’s own features on exactly the same trips. The difference measures how much the available neighborhood contributes. Building the graph from the complete day would give the test information that a passenger at 08:00 could never have had.
 
 ## How can Graph Neural Networks be used in Generative Art?
 

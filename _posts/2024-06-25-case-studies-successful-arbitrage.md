@@ -9,7 +9,7 @@ description: "Three hypothetical DEX arbitrage examples show how pool prices, fe
 permalink: "/case-studies-successful-arbitrage/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 ---
 
 A price difference between two decentralized exchanges is an invitation to calculate, not evidence of a profit. The relevant prices are the amounts obtainable for the intended trade size, after fees and price impact, at the state in which the transaction executes.
@@ -79,7 +79,7 @@ Pool-state reads, exact-input or exact-output quote functions, and a local trans
 
 Assume a hypothetical route begins with 100,000 units of the accounting stablecoin and returns 100,060 after both swaps, including pool fees and price impact. If execution costs are equivalent to 25 units, the net is 35 units. An additional 40 units of adverse execution would turn it into a loss.
 
-This arithmetic says nothing about a repeatable monthly return. To evaluate a running strategy, include failed transactions, infrastructure costs, idle capital, and periods without profitable opportunities. A record of successful trades alone omits part of the economics.
+Carry the example into a hypothetical daily ledger. One completed route earns those 35 units. Two failed attempts consume 8 units each, and node access costs 10 units for the day. That leaves 9 units before the cost of capital and operating labor. Keep rejected quotes in a separate count so a route the system declined incurs no invented transaction fee. A reader can then distinguish a good individual execution from a business that can pay for the infrastructure behind it.
 
 ### Lessons Learned
 

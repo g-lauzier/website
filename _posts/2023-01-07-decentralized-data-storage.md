@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Decentralized Data Storage: An Overview of Techniques and Algorithms"
 date: 2023-01-07 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-05 10:00:00 +0000
 categories: ["infrastructure"]
 tags: ["algorithms"]
 post_image: "/assets/images/decentralized-data-storage.webp"
@@ -123,7 +123,7 @@ A checkpoint records enough durable state to resume work without replaying the e
 
 The key question is whether the snapshot represents a consistent state. Independently copying several nodes at different moments can capture an update on one side of a relationship and omit it on the other. Coordination, logs, or application-specific recovery rules must account for that.
 
-More frequent checkpoints reduce replay work but consume I/O and storage. Test the complete restore path, including metadata and encryption keys, rather than treating the existence of snapshot files as proof of recoverability.
+To test a checkpoint, store an artwork and its catalog entry, take the snapshot, then add a second edition before stopping the service. Restore the snapshot and replay the committed log. A reader should be able to look up both editions and retrieve the matching bytes. If the catalog lists a file the store cannot return, record which component crossed the checkpoint boundary first. Shorter checkpoint intervals can reduce replay time, but they do little for that coordination fault.
 
 ![Original illustration accompanying the checkpointing section](https://guillaumelauzier.com/wp-content/uploads/2023/01/An-example-of-checkpointing.pbm_.png)
 
