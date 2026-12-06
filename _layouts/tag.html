@@ -9,6 +9,8 @@ layout: gl-default
     <h1 class="gl-tag-heading">{{ page.title | replace: '-', ' ' | upcase }}</h1>
     {% if page.title == 'partner-notes' %}
     <p class="gl-section-body">Managing Partner and General Partner perspectives on investment decisions, portfolio construction, founder support, and the responsibilities of leading a firm. These essays were added retrospectively; each shows its archive date and addition date.</p>
+    {% elsif page.title == 'historical-partner-notes' %}
+    <p class="gl-section-body">One investment question per year, starting in 2011. Each retrospective draws on sources available by its archive date and shows when it was written.</p>
     {% endif %}
     <p class="gl-tag-count">
       {% assign post_count = page.posts | size %}
@@ -19,7 +21,8 @@ layout: gl-default
   <!-- ── POSTS LIST ── -->
   <div class="gl-section gl-tag-posts" style="padding-top: 0;">
     {% if page.posts.size > 0 %}
-      {% assign sorted_posts = page.posts | sort: "date" | reverse %}
+      {% assign sorted_posts = page.posts | sort: "date" %}
+      {% unless page.title == 'historical-partner-notes' %}{% assign sorted_posts = sorted_posts | reverse %}{% endunless %}
       {% for post in sorted_posts %}
       <a href="{{ post.url }}" class="gl-post-row">
         <span class="gl-post-date">{{ post.date | date: "%b %d, %Y" }}</span>
