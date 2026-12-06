@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Harnessing the Power of Grafana for Render Farm Monitoring"
 date: 2023-04-24 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["3d-rendering"]
 post_image: "/assets/images/writing/grafana-render-farm-monitoring.webp"
@@ -19,7 +19,7 @@ original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/0
 
 A render farm can show high CPU usage while missing a deadline. It can also show idle GPUs while jobs wait for assets, licenses, or the right worker configuration. Monitoring should explain whether useful work is progressing and what is preventing the next frame from finishing.
 
-Grafana provides a place to bring those signals together. The design starts with the render workflow, then connects job-level observations with machine-level measurements.
+Grafana provides a place to bring those signals together. Begin with the producer's question: how much approved work remains, and will it arrive before delivery? Then connect the queue and frame records to the machines processing them. This makes the dashboard useful to both the person promising the deadline and the operator investigating a stalled worker.
 
 ## Separate collection, storage, and visualization
 
@@ -42,7 +42,7 @@ A useful overview should help an operator answer four questions quickly:
 | Are jobs repeatedly failing? | Failure and retry rates, error categories | Missing assets, invalid settings, unhealthy workers |
 | Is available hardware doing useful work? | Active workers, GPU/CPU utilization, I/O wait | Scheduling, data transfers, resource requests |
 
-Keep a view of the longest waits as well as averages. A reasonable average can conceal a few jobs stuck indefinitely. Compare like with like: a simple preview and a final frame with heavy effects should not share a performance baseline.
+Suppose a producer needs 240 more final frames in two hours. The farm must deliver two distinct, approved frames per minute on average. If it reports three completed attempts per minute but only one new approved frame, the delivery estimate is four hours at that rate. Count retries separately, and put the oldest waiting final frame beside that estimate. A fast preview queue can otherwise make a late delivery look healthy.
 
 ## Connect jobs to the machines running them
 
@@ -62,7 +62,7 @@ Detailed identifiers belong in searchable job records or logs that a dashboard c
 
 Alert on a condition that needs a response: a queue stalled beyond an agreed limit, repeated worker failures, a full disk, or a deadline at risk. Sustained thresholds are often more useful than a page for every brief utilization spike.
 
-Each alert should identify the affected pool, the time window, an owner, and a first diagnostic step. Suppress expected maintenance noise. A worker that is intentionally drained should not generate the same alarm as one that disappears during a job.
+Each alert should identify the affected pool, the time window, an owner, and a first diagnostic step. Distinguish a reported zero from a missing observation: “no frames completed” and “completion data stopped arriving” call for different investigations. Suppress expected maintenance noise. A worker that is intentionally drained should not generate the same alarm as one that disappears during a job.
 
 A dashboard is ready to use when the team has exercised a few failures: disconnect a test worker, submit a job with a missing asset, and interrupt a telemetry source. Confirm that the dashboard distinguishes these conditions and that the notification reaches the person who can act.
 

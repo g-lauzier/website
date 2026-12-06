@@ -14,14 +14,14 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/05/generatedart_generative_art_exhibition_2195b493-43f9-4622-942a-e5f2683a745f-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 For [GeneratedArt](https://generatedart.com), I wanted to understand the system behind a work as well as the result. The selection framework I set out in 2023 focused on artists who developed generative processes or made a substantial creative contribution through data and collaboration.
 
 That focus is a curatorial choice. It does not make other forms of digital art less valuable. It identifies the kind of practice the project was designed to examine: work whose rules, inputs and variations can be explained, discussed and adapted with the artist.
 
-A convincing application does not need the most complex algorithm. It needs a clear account of what the artist contributes and why the chosen process matters to the work.
+A useful submission connects three pieces of evidence: an output, the process that produced it and the artist’s account of the decisions that matter. For a changing work, include a short recording or a small set of variations so the reviewer can see what remains consistent. Complexity is only useful when it serves that account.
 
 ## Selection Criteria for GeneratedArt Candidates
 
@@ -45,7 +45,7 @@ Include references where they help the reader understand that relationship. Insp
 
 List the tools and versions that matter to running or presenting the work, then explain their role. A language or framework name does not tell a curator whether the project is an interactive installation, a live performance, a fixed recording or a printable system.
 
-Describe practical requirements: resolution, rendering time, hardware, external services and any dependencies that might disappear. Explain how the work behaves if an input is unavailable. For an installation, identify who can operate and maintain it.
+Give the exhibition team a small handover test. Supply a reference output, the configuration that produced it and a description of what is allowed to vary. Ask another operator to launch the work at the target resolution, then to start it once with an external input unavailable. A dated screen recording and the operator’s notes will tell a curator more about the installation requirements than a list of supported platforms.
 
 Technical proficiency is visible in those choices and in the ability to explain their limits. It does not depend on using a particular language or the newest tool.
 

@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_social_media_publications.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A good generative-art article lets readers see how a work came into being. The final image or recording matters, but so do the rules, decisions and experiments behind it. This guide sets out a practical way to prepare that kind of contribution for GeneratedArt or a similar publication.
@@ -27,9 +27,9 @@ For the current workflow, Medium’s [official submission guide](https://help.me
 
 ## Guidelines
 
-Build the article around one question: what will the reader understand after seeing your process? A description of a particle system could explain how one rule changes the motion. A project diary could show why an early experiment failed and what you changed. A critical essay could compare two approaches to authorship using specific works.
+Build the article around something a reader can inspect. For a particle study, publish two short clips made from the same starting state and change just the rule that steers neighboring particles. Caption the difference and say why you kept one version. A project diary can use the same comparison to show what failed, while a critical essay can put two credited works side by side to support an argument about authorship.
 
-Give the piece enough evidence to support that question:
+Build the explanation in the order a reader can verify it: show an output, explain the decision that shaped it, then give enough process detail to inspect that decision. Include the supporting material that fits the claim:
 
 - Show the work and identify the tools, datasets or source material used.
 - Explain your own contribution and credit collaborators, libraries and influences.

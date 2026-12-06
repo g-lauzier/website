@@ -16,10 +16,10 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Guillaume J. Lauzier on Vimeo"
 image_source: "https://vimeo.com/42269464"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/festival-robotique-epfl-2012.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-On 5 May 2012, I filmed the fifth EPFL Robotics Festival in Lausanne. The report follows the demonstrations, exhibitors, and public encounters that made robotics tangible beyond the laboratory. I filmed and edited the video using Final Cut Pro.
+On 5 May 2012, I filmed the fifth EPFL Robotics Festival in Lausanne and edited the report in Final Cut Pro. The film moves between robots in motion and the people explaining how they work. Together, those demonstrations and conversations give a public audience a way to connect an unfamiliar machine with an observable behavior.
 
 [EPFL’s report](https://actu.epfl.ch/news/robotic-festival-2012/) records approximately 15,000 visitors at that edition and features this video. The attraction was the opportunity to observe robots closely, ask questions, and, in some cases, interact with them.
 
@@ -29,7 +29,7 @@ The video includes an interview with Francesco Mondada of EPFL’s Robotics Syst
 
 Exhibitors featured in the report include Robots en Balade, DISAL, The Corpora Robotic, HEIG-VD, Festo, Faulhaber and IIT, Induct, ETH Zurich, and HES-SO Fribourg. Demonstrations range from SwissEurobot and Centre Roberta EPFL to Festo’s Air Jelly and the iCub humanoid robot.
 
-Together, these encounters show different ways of approaching movement, interaction, and control. The report is a record of the 2012 festival and of the people explaining their work to a broad audience.
+Watch the movement twice. On the first viewing, follow the silhouette of Air Jelly or the posture of iCub. On the second, look at what the film actually lets you observe about control. You can see a change in direction or a shift in balance. To learn whether it followed a programmed sequence, a sensor reading, or a human command, you need the demonstrator’s explanation. That difference is part of the pleasure of seeing a robot alongside the people who built it.
 
 ## Watch the report
 

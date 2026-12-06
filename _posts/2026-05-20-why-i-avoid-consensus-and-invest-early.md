@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Why I avoid consensus and invest early"
 date: 2026-05-20 09:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["venture"]
 tags: ["venture-capital", "early-stage", "conviction"]
 description: "Early conviction needs a differentiated insight, a clear account of what could be wrong, and a process that helps founders move forward."
@@ -31,7 +31,7 @@ Consensus tends to reward what can already be explained and compared. A familiar
 
 The important distinction is between independent judgment and reflexive contrarianism. An unpopular company is not automatically undervalued. Sometimes the objection is correct. The work is to identify the specific belief that differs from the market's view and the evidence that supports it.
 
-That belief might concern a technical capability, an overlooked customer need, or a change in the cost of serving a market. If it cannot be stated clearly, “non-consensus” risks becoming a flattering description of uncertainty.
+Take a founder building reconciliation software for marketplaces. One paying pilot might mean that the founder is an excellent troubleshooter. My investment hypothesis would be narrower: another marketplace can use the same matching engine even when its bank and ledger are different. I would ask to see the unresolved items from the second integration and how many required custom work. The result could change my mind in either direction. That is the kind of evidence I mean by [a sector primitive](/sector-primitives/).
 
 ## What early really means
 
@@ -65,7 +65,7 @@ The useful workflow begins with a coherent record of the company: its thesis, cu
 
 A practical process also distinguishes facts from interpretations. “The customer signed a paid pilot” is different from “the product has strong demand.” Keeping both the observation and the inference visible makes discussion more productive and later review more honest.
 
-After a decision, preserve the reasoning. If the company succeeds or struggles, the team can revisit what it expected, which signals were informative, and which assumptions were weak. That creates institutional memory that can improve future judgment.
+After a decision, preserve the reasoning in a form that can be revisited. For the reconciliation example, record the expectation that a second marketplace can adopt the matching engine with limited custom work, then compare it with the integration that actually happens. A change in valuation or a prestigious new investor does not answer that technical and commercial question. Keeping the original hypothesis visible makes it harder to rewrite the investment rationale around later events.
 
 The platform needs to support this behavior. The value comes from how consistently the team uses the information, rather than the volume of notes it stores.
 

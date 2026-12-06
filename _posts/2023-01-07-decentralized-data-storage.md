@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Decentralized Data Storage: An Overview of Techniques and Algorithms"
 date: 2023-01-07 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["algorithms"]
 post_image: "/assets/images/decentralized-data-storage.webp"
@@ -16,7 +16,7 @@ A storage system becomes interesting when something goes wrong: a disk disappear
 
 After my [2022 introduction to decentralized storage](https://guillaumelauzier.com/decentralized-storage-management/), I wanted to examine the mechanisms behind those promises. This guide connects the main techniques to the problems they solve. They are building blocks, not a checklist that every system must implement.
 
-The first distinction is between *distribution* and *control*. A cloud service can distribute data across thousands of machines under one operator. A decentralized network distributes some control among participants. Both need a clear consistency model, a recovery plan, and an account of whom they trust.
+The first distinction is between *distribution* and *control*. A cloud service can distribute data across thousands of machines under one operator. A decentralized network distributes some control among participants. Both need a clear consistency model, a recovery plan, and an account of whom they trust. Read the sections against one concrete promise: after a client receives a successful write response, which failures may occur before that write becomes unrecoverable? The answer connects replication, agreement, recovery, and the meaning of an acknowledgement.
 
 ## Distributed systems {#Distributed-systems}
 
@@ -123,7 +123,7 @@ A checkpoint records enough durable state to resume work without replaying the e
 
 The key question is whether the snapshot represents a consistent state. Independently copying several nodes at different moments can capture an update on one side of a relationship and omit it on the other. Coordination, logs, or application-specific recovery rules must account for that.
 
-More frequent checkpoints reduce replay work but consume I/O and storage. Test the complete restore path, including metadata and encryption keys, rather than treating the existence of snapshot files as proof of recoverability.
+To test a checkpoint, store an artwork and its catalog entry, take the snapshot, then add a second edition before stopping the service. Restore the snapshot and replay the committed log. A reader should be able to look up both editions and retrieve the matching bytes. If the catalog lists a file the store cannot return, record which component crossed the checkpoint boundary first. Shorter checkpoint intervals can reduce replay time, but they do little for that coordination fault.
 
 ![Original illustration accompanying the checkpointing section](https://guillaumelauzier.com/wp-content/uploads/2023/01/An-example-of-checkpointing.pbm_.png)
 

@@ -14,12 +14,12 @@ image_alt: "A graphite dependency lattice contains a clean path of blue replacem
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 _Originally published on [Algosize](https://algosize.com/blog/lockfile-vulns-the-95-percent-you-can-fix-in-one-pr/) — service provisioning by [algosize.com](https://algosize.com)._
 
-A dependency audit can become a backlog that nobody feels able to finish. New advisories arrive, several findings point to the same package, and the team responsible for remediation is also trying to ship features. Treating every finding as a separate project makes routine updates slow and leaves difficult migrations buried in the queue.
+A dependency audit lists findings; an engineering team needs changes it can ship and verify. Several findings may disappear through one dependency update, while one incompatible package can require a separate migration. Group the work by the change required and its exposure, then keep evidence of what each pull request resolves. That turns an expanding list into a manageable remediation process.
 
 The better workflow groups fixes by the change they require, then prioritizes them by actual exposure and urgency. Compatible updates can often move together. Breaking changes, abandoned packages, and issues without a fix need their own engineering plan.
 
@@ -105,9 +105,9 @@ If no fix is available, document the exposure and the compensating control, assi
 
 Consider a hypothetical audit with 241 findings. Suppose review shows that compatible upgrades address 228, nine need focused compatibility work, and four require migrations or replacements. These are illustrative numbers, not a customer result or a claim about typical repositories.
 
-The useful output is a plan: one or several coherent compatible-update PRs, nine bounded reviews, and four owned migration decisions. Several findings may share one underlying dependency, so the number of tasks can be much smaller than the count on the dashboard.
+Turn that backlog into two separate measurements. Suppose 40 of the 228 findings resolved by compatible updates point to one transitive package. Updating that package can eliminate all 40 entries in one change. A release manager should record the fixed package and every service that shipped the old lockfile. Repository scans show the source-level fix. Deployment records show when the last affected service received it. The nine focused reviews and four migrations each need their own owner until those changes reach their consumers.
 
-After each change, rescan and retain the evidence. Confirm the dependency paths that disappeared and investigate any unexpected additions. The result is not just a lower count; it is a clearer explanation of what changed and which risks remain.
+After each change, rescan and retain the evidence. Confirm the dependency paths that disappeared and investigate any unexpected additions. Tie the release record to the artifact that reached production, so a later incident review can connect a source-level fix with a deployed service. [Verifying software provenance](/software-provenance-verification/) explains that connection and why a valid signature still needs a separate vulnerability decision.
 
 ## A workflow you can paste into a runbook
 

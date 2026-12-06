@@ -23,6 +23,7 @@
 {% assign _au        = site.author %}
 {% assign _org       = site.organization %}
 {% assign _page_desc = page.description | default: site.description %}
+{% assign _published_at = page.retrospective_added_at | default: page.date %}
 {% assign _page_img  = page.post_image  | default: _au.image %}
 {% unless _page_img contains "http" %}
   {% assign _page_img = _site_url | append: _page_img %}
@@ -112,8 +113,8 @@
       "headline": {{ page.title | strip_html | jsonify }},
       "description": {{ _page_desc | strip_html | truncate: 200 | jsonify }},
       "url": {{ _page_url | jsonify }},
-      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      "datePublished": {{ _published_at | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: _published_at | date_to_xmlschema | jsonify }},
       "image": {
         "@type": "ImageObject",
         "url": {{ _page_img | jsonify }}

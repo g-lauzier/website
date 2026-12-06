@@ -806,6 +806,15 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
   transition: color var(--transition);
 }
+.gl-post-retrospective {
+  display: inline-block;
+  margin-left: 0.6em;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
 .gl-post-tag {
   font-family: var(--mono);
   font-size: 0.7rem;

@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Hybrid Approach to Innovation"
 date: 2022-11-01 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["infrastructure"]
 tags: ["collaboration"]
 post_image: "/assets/images/hybrid-approach-to-innovation.webp"
@@ -16,7 +16,7 @@ A team can deliver software quickly and still build something customers do not n
 
 Combining design thinking, Lean Startup, and agile delivery is useful because each addresses a different uncertainty. Design thinking investigates the problem. Lean Startup tests the assumptions behind a business. Agile practices help a team deliver and improve working software. The connection between them is evidence that changes the next decision.
 
-The aim is a learning loop, not three separate departments or a new collection of meetings.
+The practical test is whether a discovery changes what the team builds next. If interviews reveal that reimbursement delays come from missing approvals, the next experiment should address approvals; a faster receipt-upload screen would leave that finding unused.
 
 ![Original design-thinking illustration](https://guillaumelauzier.com/wp-content/uploads/2023/01/IN_DEsignthinking_Design-Thinking-2-1-1024x570.png)
 
@@ -66,13 +66,13 @@ Consider the expense example as a hypothetical sequence:
 | Is there a viable business? | Test a clear paid offer | Conversion, continued use, and delivery cost |
 | Can software deliver it reliably? | Build one complete workflow | Successful use, failure modes, and support needs |
 
-The team should be able to explain what it learned between rows. A favorable interview is not permission to skip the commercial test, and an early sale is not evidence that the software can scale.
+Suppose the pilot halves the time employees spend submitting expenses, but a bookkeeper still retypes every approved claim. Employees have a reason to use the interface. The company paying for it may care more about that last handoff. Try sending an approved claim into a second accounting system and watch what the bookkeeper still has to fix. That experiment tells the team whether to invest its next sprint in the form or in the integration.
 
 ## How is agile used in execution and solution phase?
 
 Once a problem and a promising approach are clear enough, use delivery cycles to make the solution usable. Keep the learning question visible in the backlog: a task should connect to a user outcome, an operational need, or a known risk.
 
-For each release, define the smallest complete behavior, the conditions under which it is safe to use, and how the team will observe success or failure. Review actual use alongside delivery metrics. Finishing more tickets is useful only if it advances the product or makes it more reliable.
+For each release, define the smallest complete behavior, the conditions under which it is safe to use, and how the team will observe success or failure. In the expense example, follow a claim all the way to reimbursement and record where someone still intervenes. A completed form is an intermediate event; a correctly reimbursed employee is the outcome the workflow exists to produce. Review that evidence alongside delivery metrics before choosing the next release.
 
 Discovery continues during execution. If users abandon a workflow, the answer may require a different interaction, a different offer, or a different understanding of the problem. A delivery process should make that revision possible without treating every changed assumption as a failure of planning.
 

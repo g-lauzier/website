@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_ethereum_oracle_d5ca524d-218b-411d-8bef-f47cab4abc34-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A collaborative NFT project often needs two kinds of information: who contributed to the work, and which external facts should affect its behavior. These are separate responsibilities. Contributor records belong to the project's agreement and contract design; external facts need an authenticated path from their source to the contract.
@@ -110,8 +110,8 @@ The durable architecture is the data lifecycle. In schematic form:
 
 This is pseudocode for the responsibilities, not a deployable Chainlink SDK example. The exact interfaces, forwarder addresses, and authentication rules must come from the selected supported environment.
 
-For an artwork that responds to weather, record the observation location, measurement unit, timestamp, and source. Decide whether an old value remains usable during an outage and whether a delayed report may overwrite a newer one. If the answer is no, enforce that rule before applying the update.
+Imagine a weather-driven work receives two temperature readings for the same station. The 14:05 reading arrives first and the 14:00 reading arrives a minute later. If the work represents current conditions, applying the second arrival would move the work backwards in time. Keep the observation time, station and unit with each value. Specify whether to hold the last frame, display a stale-data indicator or use an artistic fallback while the source is unavailable.
 
-Authentication establishes who or what produced a report under the workflow's trust model. It does not establish that an external API is factually correct. Multiple operators querying the same faulty source can still agree on a faulty result. Source selection and validation remain part of the application's design.
+Authentication establishes who or what produced a report under the workflow's trust model. Source validation answers a further question: is the report suitable for this update? A correctly signed temperature of 72 is ambiguous until the contract knows whether the unit is Celsius or Fahrenheit. Preserve the source, observation time and unit through the whole workflow, and reject a report whose meaning the receiver cannot determine. Multiple operators querying the same faulty source can still agree on a faulty result.
 
 Contributor management and oracle integration meet at that boundary: who is authorized to change which state, on what evidence, and under what agreement? Clear answers make a dynamic NFT easier to maintain, review, and explain to the people relying on it.

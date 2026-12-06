@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/11/go-raiding-survey.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 I created [GO Raiding](https://goraiding.com) to examine how Pokémon GO players experienced the April 2023 changes to remote raiding. The project connected questions about participation and spending with a broader concern: whether the game remained accessible to people with different locations, mobility and caring responsibilities.
@@ -39,9 +39,9 @@ The main value of the responses is in identifying questions for further investig
 
 The survey was offered in multiple languages. The project aggregated responses and summarized ratings of participation, satisfaction, communication and related topics. Its published Inclusion Index combines an Accessibility Score and a Suitability Score through a simple average.
 
-That index is a project-specific measure. A score on a 100-point scale should not be interpreted as the percentage of players who are included, nor as a validated universal measure of accessibility.
+An average can hide a change in the experience it describes. For illustration, an Accessibility Score of 40 and a Suitability Score of 80 would give the same index of 60 as two scores of 60. A reader trying to design a better raid experience would need the two components and their questions. The index summarizes the responses on its own scale. It supplies no count of how many people could actually join a raid.
 
-Participation was voluntary. Recruitment channels, translation choices, question wording, missing answers and the timing of responses can influence the results. A careful reuse of the findings should state the sample size for each question and preserve the underlying wording and scoring method.
+Participation was voluntary, and the headline participant count is not automatically the denominator for every result. A respondent may skip a question or encounter a different translated wording. When reusing a score or percentage, retain its snapshot date, question, number of valid answers and calculation. Recruitment and translation also limit which wider conclusions the responses can support.
 
 ## Implications and Moving Forward
 

@@ -16,13 +16,11 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Noctune on Vimeo"
 image_source: "https://vimeo.com/51304127"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/06/vj-gig-guillaume-lauzier.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-I created this teaser for my VJ performance at London Lausanne Konekshan in Lausanne in 2012. The visual approach combined footage of dance and everyday movement with contrasting effects and layers of color.
+I made this teaser for London Lausanne Konekshan, an Afro-fusion VJ performance in Lausanne in 2012. Footage of dancing and everyday movement supplied the gestures I worked with through layers of color and effects. The linked piece is the teaser, a short view of that visual approach.
 
-The material was treated as a basis for audiovisual composition: movement, rhythm and repetition connect the images to the music. The soundtrack is Zepherin Saint’s “Love Of My Life (Atjazz Astro Dub).”
-
-The teaser pairs dance imagery with electronic music, using color and effects to emphasize movement. It documents my approach to live visuals during that period.
+In the teaser, try following a gesture through a change of color, then watch the same passage against the beat. Those are two ways to read the movement in the cut. The soundtrack is Zepherin Saint’s “Love Of My Life (Atjazz Astro Dub).”
 
 [London Lausanne Konekshan Teaser](https://vimeo.com/51304127) from [Noctune](https://vimeo.com/noctune) on [Vimeo](https://vimeo.com).

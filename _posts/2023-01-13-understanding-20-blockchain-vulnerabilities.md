@@ -14,12 +14,12 @@ image_height: 900
 image_alt: "A blue inspection light reveals hairline gaps in a ring of connected graphite blocks."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/01/generatedart_blockchain_attack_3ae5c706-8a16-4238-808a-32eef2f3db8b.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A blockchain can preserve an agreed transaction history while the application built around it still fails. A stolen signing key, a manipulated price feed, and a consensus attack are different failures. They expose different assets and require different defenses.
 
-This guide retains twenty threat categories, but they are not twenty independent defects in every blockchain. Some overlap; others concern applications, network infrastructure, or human decisions. The aim is to identify **which assumption an attacker would have to break**, then choose a control that addresses that assumption.
+Use the twenty categories below as a map of trust assumptions. For each one, identify the asset at risk, the authority an attacker needs, and the component that could enforce a defense. Some categories overlap and some apply only to particular designs. A useful review explains why a threat applies to the system under examination and gives someone responsibility for testing the relevant control.
 
 ## Reading the threat model {#contents}
 
@@ -33,7 +33,7 @@ Start by naming the chain, application, participants, and assets under review. A
 | Custody and identity | Who can sign, approve, recover, or change a key? |
 | Governance and operations | Who can upgrade the system, change its rules, or respond to an incident? |
 
-The examples below explain mechanisms and defensive reasoning. They should not be read as claims that a named network has an unpatched vulnerability today.
+Suppose a wallet displays a transfer as complete and a recipient’s accounting system still shows it as pending. An incident reviewer needs the signed transaction identifier, the ledger state each system observed, and each application’s confirmation rule. That evidence can distinguish a stale display from a disagreement over settlement. Naming the asset and the boundary first helps a team decide whether to ask the wallet operator, the infrastructure provider, or the recipient’s bookkeeper to investigate.
 
 ## 51% attacks
 

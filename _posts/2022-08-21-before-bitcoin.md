@@ -14,12 +14,12 @@ image_height: 900
 image_alt: "Metallic discs and partial arcs form a progression toward a translucent blue disc."
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2022/12/Logo-e-gold.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Bitcoin did not begin the search for digital money. Earlier systems and proposals had already explored online payments, cryptographic identities, and alternatives to conventional banking. What differed was where users had to place their trust.
 
-E-gold and b-money make that distinction especially clear. One was an operated payment service backed by a physical asset. The other was a proposal for participants to maintain balances without a central operator. Treating both as early versions of the same technology misses the design choices that mattered.
+E-gold and b-money expose two different problems. E-gold users depended on an operator's accounts and custody of precious metals. B-money asked how participants could maintain accounts without that central operator. Reading them together separates the question of what backs a balance from the question of who agrees that it belongs to you.
 
 ## What was e-gold?
 
@@ -41,4 +41,4 @@ Those questions remained difficult. Agreeing on a balance is not enough if parti
 
 The [Bitcoin white paper](https://bitcoin.org/bitcoin.pdf), published in 2008, explicitly cites b-money and Hashcash. Bitcoin's network began operating in 2009. Its contribution was to combine signed transactions, a chain of proof-of-work blocks, and incentives into a working approach to ordering payments without a trusted payment processor.
 
-The useful historical comparison is therefore about trust and coordination. E-gold put the operator at the center. B-money described ways to distribute accounting. Bitcoin supplied a particular mechanism for participants to converge on a transaction history. Each helps explain why digital cash was an engineering problem as much as a new form of money.
+Imagine a shopkeeper deciding whether to hand over a purchase when a payment arrives. An e-gold credit gave the shopkeeper a claim on an account maintained by an operator, with the backing metal in someone else's custody. Dai had to explain how a community could agree on that account entry. Bitcoin gave the shopkeeper a history they could verify and a decision about how much confirmation to wait for. To evaluate a digital cash proposal, that shopkeeper still needs to know who keeps the books, who stands behind the balance and when the seller can rely on the transfer.

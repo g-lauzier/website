@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/generatedart_Generative_window_art_commercial_ed58436b-fd5d-4219-8697-8ee5582409cc-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 A window pattern changes with its setting: daylight passes through it, shadows move across the room, and the view from outside differs from the view within. Generative design offers a way to work with those relationships by varying density, scale and orientation across the glass.
@@ -35,13 +35,13 @@ Vinyl or printed film is suitable for patterns that can be fabricated in sheets 
 
 Projection offers a different approach: the image can change over time, but visibility depends on ambient light, the receiving surface and the projector position. It requires power, calibration and ongoing operation. It should not be assumed to provide the privacy or solar performance of a physical window treatment.
 
-A useful design tool is a controlled density gradient. Generate several versions, then compare them at the actual viewing distance. Keep circulation, signage and required visibility in mind when placing dense regions.
+For the street-facing meeting room, mark the height of a seated face on a measured elevation. Make a full-size strip of the proposed density gradient across that height and hold it in place. Have one person sit at the table while another approaches from the pavement. Repeat after dark with the room lit, and note exactly which sightlines still need screening before extending the pattern across the glass.
 
 ## Installation and Maintenance
 
 Test a sample on the intended glazing before a full installation. Review the pattern from inside and outside in daytime and evening conditions. Confirm application methods, cleaning products and removal options with the fabricator or manufacturer.
 
-For a projected work, document the projector alignment, content settings and restart process. For a physical treatment, retain the pattern file and material specification so damaged sections can be replaced consistently.
+The maintenance record should match the chosen treatment. For projection, retain alignment, content settings and a restart procedure. For film or another physical treatment, retain the approved pattern, panel positions and material specification. A replacement panel needs to meet its neighbors at the same scale; a restarted projection needs to return to its approved position.
 
 ## Conclusion
 

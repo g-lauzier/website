@@ -14,12 +14,12 @@ image_alt: "Graphite architectural modules linked by blue optical threads beneat
 image_caption: "Editorial illustration."
 image_width: 1600
 image_height: 900
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 _Originally published on [Axal VC](https://axal.vc/articles/how-ai-is-changing-startup-investment-and-venture-support)._
 
-AI can change venture work most immediately in the tasks surrounding a decision: finding relevant context, organizing evidence, preparing follow-ups, and tracking what happens next. Those tasks consume time and shape the quality of the conversation between a founder and an investor.
+A useful investment brief should let a partner find the source of a claim, see what remains uncertain, and arrive with better questions. A useful portfolio workflow should carry a founder’s request through to a clear next action. These are concrete places to evaluate AI in venture work, because the team can inspect both the evidence it receives and the work it completes.
 
 My thesis is that a better operating system for venture should make judgment easier to exercise. Faster document production is useful only if the team can tell which statements are supported, which questions remain open, and who is responsible for the next action. That is the direction behind Axal VC.
 
@@ -29,7 +29,7 @@ A founder’s story often lives across a deck, meeting notes, financial document
 
 AI can help organize this material into a usable record. For example, a meeting summary can distinguish what the founder said, what the investor inferred, and what still needs verification. A follow-up draft can point to the unanswered question rather than generate another generic request for information.
 
-The underlying records matter. A summary should retain links to its sources and the dates they describe. If a revenue figure changes between two documents, the system should preserve the discrepancy for review instead of quietly choosing one. The useful workflow ends with a clearer evidence trail.
+Suppose a founder’s deck lists €1.2 million of annual recurring revenue and a meeting note mentions €1.5 million. A useful brief preserves both figures, dates each source, and asks whether the later number includes signed customers who have yet to go live. A meeting assistant, an investment memo, and a portfolio update can all draw on the resulting answer if the team stores the definition and its source with the figure. I would look for that reuse when assessing the underlying AI system.
 
 ## Founders expect more from investors
 

@@ -9,10 +9,10 @@ description: "How generative art can translate light, vibration, and chemical me
 permalink: "/expanding-human-perception/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Generative art can make phenomena accessible that our senses cannot detect directly. A sensor measures something; a rule translates the measurement; an image, sound, or physical response makes the result perceptible. The artistic opportunity lies in that translation.
+A temperature reading can become a band of color, a pulse of sound, or a vibration in the hand. Generative art builds these translations from three parts: a measurement, a mapping rule, and an output a visitor can perceive. Examining each part reveals what the work communicates and where the artist has introduced an interpretation.
 
 This does not give a viewer a new biological sense. It creates a representation, with choices about scale, emphasis, and meaning. An infrared image and a sound generated from temperature data can describe the same environment while making different aspects of it noticeable.
 
@@ -28,7 +28,7 @@ Sound can also become a translation medium. Recordings outside a listener’s he
 
 Those are different operations. Shifting the frequency of a recording preserves some of its acoustic relationships. Turning air-quality measurements into musical notes introduces a mapping designed by the artist. Neither should be presented as an unmediated recording of what the environment “sounds like.”
 
-A useful experiment is to keep one mapping stable: increasing concentration could increase pulse density, for instance. The audience can then learn a relationship rather than encounter a succession of arbitrary effects.
+Try recording three sensor states for a sonification study: a steady reading, a sharp rise, and a disconnected sensor. Map the rise to a denser pulse and give missing data its own audible or visible cue. Then play the recordings in a different order and ask a listener which contains the rise. If the listener mistakes silence after a disconnect for a zero reading, the instrument has uncovered an ambiguity the artist can choose to resolve or to explore deliberately.
 
 ## Touch
 

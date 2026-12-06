@@ -9,10 +9,10 @@ description: "A practical introduction to DeFi: how lending and trading work, wh
 permalink: "/the-basics-of-defi/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-DeFi moves parts of financial activity into software that people can inspect and interact with on a blockchain. A user can swap tokens, supply liquidity, or borrow against collateral through a wallet. The interesting change is how these services are coordinated—and who remains responsible when something goes wrong.
+DeFi lets a wallet interact with financial rules recorded in smart contracts: swap assets, supply liquidity or borrow against collateral. To understand a service, follow the assets through one complete operation. Identify what the user transfers, what claim or debt they receive, and which conditions govern getting their funds back.
 
 The term covers systems with very different levels of decentralization. Open access to a contract does not mean that its interface, price feed, stablecoin issuer, or upgrade keys are equally open. Understanding those dependencies is part of understanding the product.
 
@@ -62,4 +62,4 @@ Users also face transaction costs, failed transactions, liquidation, and limited
 
 The useful question is which financial tasks benefit from shared, programmable infrastructure. Transparent collateral records and atomic settlement can be valuable. They need to be weighed against operating costs, privacy needs, and the ability to recover from mistakes.
 
-For a new user, a sensible starting point is to trace one transaction end to end: what is signed, which contract receives the assets, who can change the rules, and how the position can be closed. That understanding is more durable than a total-value-locked headline or a promised yield.
+To trace one loan, start with the wallet balance before the deposit. Identify the asset the contract now holds, the debt the borrower owes and the price feed used to value the collateral. Then ask what a borrower would need to close the loan if its original website disappeared. A second interface that can read the position, submit repayment and recover the collateral demonstrates something concrete about the lending protocol's independence.

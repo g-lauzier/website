@@ -16,11 +16,11 @@ image_caption: "Thumbnail from the original video."
 image_credit: "Guillaume J. Lauzier on Vimeo"
 image_source: "https://vimeo.com/39495561"
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/first-nights-in-tokyo.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-I filmed “First Nights in Tokyo” during the winter of 2012 on a Canon 5D Mark II. The film moves between snowy Shibuya, Tokyo Tower, the temples of Asakusa, and the streets of Omotesando and Harajuku.
+“First Nights in Tokyo” brings together footage I shot on a Canon 5D Mark II during the winter of 2012. The film moves from snowy Shibuya to The Quest in Roppongi, with Tokyo Tower, Asakusa, Omotesando and Harajuku along the way. The November date belongs to this archive entry; the trip and footage are from that earlier winter.
 
-Nightlife scenes include The Quest in Roppongi. Rather than a complete city guide, the video is a sequence of places and impressions from that trip, set to The Subs’ “Don’t Stop” (Autoerotique remix).
+The Subs’ “Don’t Stop” (Autoerotique remix) gives these separate locations a common soundtrack. The film follows that musical sequence through the city.
 
 [First nights in Tokyo](https://vimeo.com/39495561) from [Guillaume J. Lauzier](https://vimeo.com/guillaumelauzier) on [Vimeo](https://vimeo.com).

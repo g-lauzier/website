@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/04/169.jpg"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Pokémon GO’s April 2023 remote-raid changes raised a product-design question: how can a game encourage people to meet outdoors while remaining accessible to players who cannot reliably do so?
@@ -25,7 +25,7 @@ The [official announcement](https://pokemongo.com/news/remote-raid-passes-update
 
 My concern is that a single participation rule can overlook very different circumstances. A player in a dense city with an active group has options that someone in a rural area may not have. Disability, caring responsibilities, work schedules and limited transport can also determine whether an in-person raid is practical.
 
-A policy announcement explains intent. Meaningful dialogue also requires listening to those constraints, showing how feedback affects decisions and explaining which alternatives were considered. The question is whether affected players have a useful route into that process.
+A useful review would follow the same players before and after the change and ask what prevented participation on specific occasions. Someone who chose to skip a raid and someone who could no longer reach one may disappear from an activity count in the same way. Those answers would help connect the policy’s stated intent to the experience it produced.
 
 ## Sustainability Concerns
 
@@ -37,7 +37,7 @@ The environmental concern therefore needs measurement: travel mode, distance, tr
 
 Remote participation can connect players across distance and accommodate constraints that a location-based game cannot remove. Reducing it may affect players unevenly even when the formal rule is the same for everyone.
 
-A stronger policy review would examine participation by relevant player groups, alongside aggregate raid activity. It could test ways to reward local play while maintaining workable remote access, and ask players with accessibility needs to evaluate those options.
+A policy review should count who can still join a raid at all. In a hypothetical town, the same group of regulars could complete more local raids while players who relied on remote invitations disappear from the count. The total could rise even as access narrows. Pair raid totals with the share of previously active players who can still participate, and ask those who dropped out what changed.
 
 ## Conclusion
 

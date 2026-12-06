@@ -2,7 +2,7 @@
 layout: posts/post
 title: "Bootstrapping and Equity Management"
 date: 2023-06-10 00:00:00 +0000
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 categories: ["fintech"]
 tags: ["bootstrapping", "business-model", "cap-table"]
 post_image: "/assets/images/writing/bootstrapping-equity-management.webp"
@@ -27,7 +27,7 @@ An equity trap is not simply a low ownership percentage. It is a financing struc
 
 A larger percentage of a company unable to progress is not automatically a better outcome than a smaller percentage of one that can. Conversely, raising capital on attractive headline terms can be costly if the round funds activity without reducing an important business risk.
 
-Before discussing a valuation, write down the milestone, the spending required, the assumptions behind that spending, and the options if progress takes longer than expected.
+For an infrastructure startup, “sign a second customer” is a sharper financing milestone if it specifies how the second customer gets running. Did both customers use the same documented interface? How much bespoke integration did the founders have to fund? Set aside the engineering time and cash for that second installation in the round model. It may reveal that the first sale financed a useful custom project whose reusable component still needs to be built.
 
 ## Bootstrapping: A Pathway to Self-Funding
 
@@ -61,7 +61,7 @@ Use this kind of model to ask what the company receives for each change in owner
 
 Some businesses need substantial capital before they can generate revenue. Others face a time-sensitive opportunity or a development cycle that customer payments cannot support. In those cases, insisting on bootstrapping can become a constraint rather than a discipline.
 
-Compare funding paths against the same operating plan. What can the company accomplish from revenue? What changes with additional capital? Which costs are reversible if demand disappoints? A funding decision is stronger when these questions have answers beyond “we could hire more people.”
+Compare funding paths against the same dated operating plan. Put customer collections, payroll and the next financing milestone on one cash schedule. Then delay the largest expected receipt and the next raise separately. The first month in which obligations exceed available cash tells the founders when they need to change spending or financing assumptions. A lower dilution figure cannot answer that timing question.
 
 ## Avoiding the Equity Trap through Equity Management
 

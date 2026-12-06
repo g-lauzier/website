@@ -9,10 +9,10 @@ description: "How federated learning keeps training data distributed, why model 
 permalink: "/federated-learning-privacy/"
 image_width: 1408
 image_height: 768
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
-Federated learning changes where model training happens. Instead of collecting every participant’s records in one place, it coordinates learning across devices or organizations that retain their own data. That can reduce the need to move sensitive records, but it does not automatically make the resulting system private, secure, or fair.
+Federated learning coordinates model training while participating devices or organizations keep their records locally. The records stay distributed; information derived from them still moves through the training process. Understanding those messages is the starting point for evaluating both the model’s usefulness and the privacy claim.
 
 The useful question is therefore more precise than “Can we train without sharing data?” Ask **which information moves, who can observe it, and what an observer could infer**. A gradient, activation, or trained model can reveal information even when the original record never leaves its owner.
 
@@ -54,7 +54,7 @@ A round looks like this:
 
 The number of local steps is a practical trade-off. More local work can reduce communication rounds, but it can also make participants’ models diverge when their data differ. Weighting by dataset size is an optimization choice; it does not establish fair performance across groups.
 
-Evaluate the global model on more than a pooled average. In the three-organization example, a large site can dominate the aggregate while a smaller site experiences worse results. The evaluation should reveal that outcome before deployment.
+Consider a hypothetical round of evaluation with 800, 100, and 100 held-out cases at three sites. If local accuracies are 96%, 90%, and 60%, pooling the 1,000 predictions gives 91.8% accuracy. Giving each site equal weight gives 82%. Both figures describe the same model. An agreement that promises each organization an improvement needs a comparison with each site’s own baseline, alongside counts and uncertainty for the smaller sites.
 
 ## Federated Stochastic Gradient Descent
 

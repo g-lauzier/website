@@ -14,7 +14,7 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_generative_art_sound_frequency.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Emotional XYZ Sound Wave is a concept for turning speech into a visual and potentially tactile experience. The idea is to give different features of a voice a spatial expression, so that a participant can see and explore how the representation changes while they speak.
@@ -29,7 +29,7 @@ A prototype could use the horizontal axis for a chosen spatial position, the ver
 
 An initial version could let participants label their own experience. That would make it possible to explore the representation without presenting automatic classification as a prerequisite. If a model is introduced later, show uncertainty and let the participant correct or ignore its estimate.
 
-The audio and visual paths also need to be distinguished. A microphone captures sound; analysis produces features; a renderer maps those features into geometry. A separate synthesis or haptic stage can translate selected values into output. An actuator is not needed to capture a voice that is already available through a microphone.
+The prototype has three stages to inspect: audio capture, feature estimation and visual rendering. A microphone supplies the signal; an analyzer estimates a feature such as pitch; the renderer maps that estimate to movement. Consider a pause between words. If the analyzer cannot assign a pitch, the picture could leave a gap. Drawing a point at zero would turn missing evidence into a visible claim. A separate actuator can provide tactile output from the same chosen mapping.
 
 In the [Web Audio API](https://www.w3.org/TR/2021/REC-webaudio-20210617/), an oscillator generates a periodic signal, a gain node changes amplitude and a stereo panner controls left-right placement. Changing gain does not directly set a visual object’s depth, and a stereo panner is not a full three-dimensional positioning system. The visual coordinates must be controlled in the renderer; spatial audio requires an appropriate audio model.
 

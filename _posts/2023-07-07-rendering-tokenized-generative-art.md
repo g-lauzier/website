@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/07/generatedart_ethereum_smart_contract_8a8913a8-7ab4-40f5-bb5d-2fb3f2eca9b5-2.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Rendering a tokenized artwork involves more than reading who owns an NFT. The application has to identify the work, retrieve the right files or code, and reproduce the intended visual result. The blockchain is one component of that process.
 
-A useful architecture separates three layers: the generator that creates the work, the contract that records the token, and the renderer that presents it. Keeping those responsibilities explicit makes it easier to understand what will still function if an individual website or service disappears.
+Separate the generator that creates the work, the contract that records the token, and the renderer that presents it. If a gallery shows a blank frame, inspect those boundaries in order: can it identify the token, retrieve the specified materials and execute or display them in the intended environment? The answer locates the missing dependency before anyone mistakes a display failure for a missing asset.
 
 ## 1. An Overview of Tokenized Generative Art
 
@@ -59,7 +59,7 @@ Ownership enumeration is a separate task. Not every ERC-721 contract implements 
 
 Treat retrieved metadata and interactive content as untrusted inputs. Limit response sizes, handle failed requests, and isolate executable artwork from wallet permissions and the main application's origin. A piece that includes JavaScript should not automatically inherit the privileges of the website displaying it.
 
-For static media, keep the original dimensions and provide useful alternative text. For interactive work, preserve a preview and explain the controls. Rendering quality includes accessibility and graceful failure, not just the successful loading of an asset.
+For a gallery handover, package one token's metadata, dependency versions, fonts, generator inputs and a reference image. Ask someone to render it on a clean machine using those materials. For an animated work, include a reference frame at an agreed time and describe any variation the artist intends. Record any calls the renderer still makes to the original studio's servers. The list tells a conservator which dependencies still need a second home. Record the original dimensions, and include alternative text and a still preview for visitors who cannot run the piece.
 
 ## 6. The Marketplace: Buying, Selling, and Trading
 

@@ -14,12 +14,12 @@ image_width: 1600
 image_height: 900
 image_caption: "Editorial illustration."
 original_post_image: "https://old.guillaumelauzier.com/wp-content/uploads/2023/02/generatedart_homomorphic_encryption.png"
-last_modified_at: 2026-11-22 12:00:00 +0000
+last_modified_at: 2026-12-06 01:00:00 +0300
 ---
 
 Encryption usually protects information while it is stored or transmitted. Processing it often means decrypting it first. Homomorphic encryption changes that arrangement: a service can perform supported computations on ciphertexts, returning a result that the key holder can decrypt.
 
-The appeal is concrete. A data owner may want a computation performed without giving the operator access to the underlying values. The challenge is designing a useful calculation, an acceptable performance budget, and a security model that covers the entire exchange.
+The first design decision is the question the service must answer. An encrypted total requires a different calculation from a search, a comparison, or a model prediction. Specify that result, who may decrypt it, and how quickly it is needed before choosing a scheme. Those requirements determine whether the additional computation buys a useful confidentiality guarantee.
 
 ## Computing without revealing the input
 
@@ -41,7 +41,7 @@ Three terms describe different capabilities:
 
 A related term, **leveled FHE**, refers to supporting a chosen bounded circuit depth through parameter selection. Some constructions use **bootstrapping** to refresh a ciphertext and enable further computation. Neither term implies that a large calculation is inexpensive. The [Canadian privacy commissioner’s technical explanation](https://www.priv.gc.ca/en/blog/20231024/) provides a more detailed account of these distinctions.
 
-Choose the required computation before choosing the most general label. An application that needs encrypted totals has different requirements from one evaluating a neural network. A narrowly defined calculation may permit a much simpler design.
+Suppose an operator needs only the average of 30 daily readings from one encrypted meter. With a public count of 30, the operator can return an encrypted sum and the authorized recipient can divide after decryption. If the meter has missing readings, the parties must decide whether the denominator counts valid samples or all calendar days. That choice can change the meaning of the answer more than a faster encryption library does. In this example, a public count also reveals how many samples contributed.
 
 ## What remains exposed
 
